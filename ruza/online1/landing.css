@@ -1,0 +1,635 @@
+/* Руза · лендинг выпуска — тёмная тема, богатое оформление */
+:root{
+  --bg:#0b0e14; --bg2:#121826; --panel:#161d2e; --panel2:#1c2438;
+  --line:#2a3550; --line2:#3a4a70;
+  --ink:#e8edf7; --ink2:#9fb0cc; --ink3:#66789b;
+  --gold:#d9b26a; --gold2:#f0d29a;
+  --ok:#3ecf8e; --okbg:rgba(62,207,142,.12);
+  --run:#ff6b6b; --runbg:rgba(255,107,107,.12);
+  --wait:#5b6b8c; --waitbg:rgba(91,107,140,.12);
+  --fail:#ff4d4d;
+  --accent:#7aa2ff;
+  --shadow:0 10px 30px rgba(0,0,0,.45);
+  --r:16px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:
+    radial-gradient(1200px 600px at 15% -10%, #1a2440 0%, transparent 55%),
+    radial-gradient(900px 500px at 110% 10%, #241a2e 0%, transparent 50%),
+    var(--bg);
+  color:var(--ink);
+  font:15px/1.5 "Segoe UI",-apple-system,Roboto,Arial,sans-serif;
+  min-height:100vh;
+}
+.wrap{max-width:1180px;margin:0 auto;padding:22px 20px 60px}
+
+/* ---------- верхняя панель ---------- */
+.topbar{
+  display:flex;flex-direction:column;align-items:stretch;gap:12px;
+  padding:14px 18px;margin-bottom:22px;
+  background:linear-gradient(180deg,var(--panel2),var(--panel));
+  border:1px solid var(--line);border-radius:var(--r);
+  box-shadow:var(--shadow);
+}
+.topbar-row{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.who{display:flex;align-items:center;gap:10px;min-width:0}
+/* Круглый портрет агента. Когда картинки нет, тот же круг держит его знак. */
+.agent-avatar{
+  width:44px;height:44px;flex:0 0 44px;border-radius:50%;object-fit:cover;
+  border:2px solid var(--gold);background:var(--panel2);
+  display:grid;place-items:center;color:var(--gold);font-size:20px;
+}
+.agent-avatar-empty{font-size:22px}
+.brand{font-weight:700;letter-spacing:.4px;color:var(--gold2)}
+.logo{color:var(--gold);margin-right:6px}
+.ep-title{flex:1;text-align:center;color:var(--ink2);font-size:15px}
+.topbar-right{display:flex;align-items:center;gap:12px}
+.clock{font-variant-numeric:tabular-nums;color:var(--ink3);font-size:13px}
+
+/* режим панели: автоматически или пошагово */
+.mode-box{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+  padding:10px 14px;border:1px dashed var(--line2);border-radius:12px;
+  background:rgba(0,0,0,.18);
+}
+.mode-label{font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:var(--ink3)}
+.chk{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:14px;color:var(--ink);cursor:pointer;user-select:none;
+}
+.chk input{width:18px;height:18px;accent-color:var(--gold);cursor:pointer;margin:0}
+
+.btn{
+  border:1px solid var(--line2);background:var(--panel2);color:var(--ink);
+  padding:8px 14px;border-radius:10px;cursor:pointer;font-size:13px;
+  transition:.15s;font-weight:600;
+}
+.btn:hover{background:var(--line);border-color:var(--accent)}
+.btn-ghost{background:transparent}
+
+/* ---------- конвейер ---------- */
+.pipeline{display:flex;flex-direction:column;gap:0}
+
+.step{
+  position:relative;
+  background:linear-gradient(180deg,var(--panel),var(--bg2));
+  border:1px solid var(--line);border-radius:var(--r);
+  box-shadow:var(--shadow);
+  opacity:.45;filter:saturate(.4);
+  transition:opacity .5s,filter .5s,border-color .3s,transform .3s;
+}
+.step.open{opacity:1;filter:none}
+.step.open.running{border-color:var(--run)}
+.step.open.done{border-color:var(--ok)}
+.step.open.failed{border-color:var(--fail)}
+
+.step-head{
+  display:flex;align-items:center;gap:14px;
+  padding:16px 18px;cursor:pointer;user-select:none;
+}
+.badge{
+  width:38px;height:38px;flex:0 0 38px;border-radius:50%;
+  display:grid;place-items:center;font-weight:800;font-size:16px;
+  background:var(--waitbg);color:var(--wait);border:2px solid var(--line2);
+  transition:.4s;
+}
+.step.running .badge{background:var(--runbg);color:var(--run);border-color:var(--run);animation:pulse 1.4s infinite}
+.step.done .badge{background:var(--okbg);color:var(--ok);border-color:var(--ok)}
+.step.failed .badge{background:rgba(255,77,77,.15);color:var(--fail);border-color:var(--fail)}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,107,107,.5)}70%{box-shadow:0 0 0 12px rgba(255,107,107,0)}100%{box-shadow:0 0 0 0 rgba(255,107,107,0)}}
+
+.step-title{flex:1;min-width:0}
+.step-title h3{margin:0;font-size:16px;font-weight:700;color:var(--ink)}
+.step-title p{margin:2px 0 0;font-size:13px;color:var(--ink3)}
+
+.step-status{
+  font-size:12px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;
+  padding:6px 12px;border-radius:999px;white-space:nowrap;
+}
+.st-queued{background:var(--waitbg);color:var(--wait)}
+.st-running{background:var(--runbg);color:var(--run)}
+.st-done{background:var(--okbg);color:var(--ok)}
+.st-failed{background:rgba(255,77,77,.15);color:var(--fail)}
+
+/* Счётчик набора («5 из 6»): пока набор неполон, он предупреждает цветом. */
+.set-count{
+  font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;
+  border:1px solid var(--fail);color:var(--fail);white-space:nowrap;
+  font-variant-numeric:tabular-nums;
+}
+.set-count.full{border-color:var(--line);color:var(--ink3);font-weight:600}
+
+.chev{color:var(--ink3);transition:.3s;font-size:14px}
+.step.open .chev{transform:rotate(180deg)}
+
+/* прогресс-бар под статусом */
+.prog{height:4px;border-radius:4px;background:var(--line);overflow:hidden;margin:0 18px}
+.prog > i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--run),var(--gold));transition:width .6s}
+.step.done .prog > i{background:linear-gradient(90deg,var(--ok),#8fe6bd);width:100%!important}
+.prog-meta{font-size:11px;color:var(--ink3);padding:4px 18px 0;display:flex;justify-content:space-between}
+
+/* тело блока */
+.step-body{
+  max-height:0;overflow:hidden;transition:max-height .5s ease;
+  border-top:1px solid transparent;
+}
+.step.open .step-body{max-height:3000px;border-top-color:var(--line)}
+.step-inner{padding:16px 18px 18px}
+
+/* Дорожки: все шесть в одном экране — три колонки на широкой панели,
+   две на ноутбуке, одна на телефоне. minmax(0,1fr) — чтобы встроенный
+   плеер не распирал колонку своей минимальной шириной. */
+.audio-grid{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:12px;align-items:start;
+}
+@media (max-width:900px){.audio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.audio-grid{grid-template-columns:1fr}}
+/* Согласующие боксы («да/нет» и «сохранить правку») стоят в самой сетке — сразу
+   за русским мастером, перед переводами (правило владельца 29.10.2026). Отступ
+   им даёт gap сетки, поэтому верхнее поле снято, а ширина колонки та же. */
+.audio-grid .block-opts{margin-top:0;min-width:0}
+.audio-grid .card{min-width:0}
+.audio-grid audio{width:100%;max-width:100%;height:32px}
+.audio-grid .v{font-size:12px;color:var(--ink3);font-variant-numeric:tabular-nums}
+
+/* карточки артефактов */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.card{
+  background:var(--panel2);border:1px solid var(--line);border-radius:12px;
+  padding:12px;display:flex;flex-direction:column;gap:8px;
+}
+.card .k{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--ink3)}
+.card .v{font-size:14px;color:var(--ink);word-break:break-word}
+.card img{width:100%;border-radius:8px;border:1px solid var(--line);display:block}
+a.link{color:var(--accent);text-decoration:none;font-size:13px}
+a.btn-open{align-self:flex-start;display:inline-block;text-decoration:none}
+.lang-note{font-size:13px;color:var(--ink3);align-self:center}
+a.link:hover{text-decoration:underline}
+
+/* ---------- этап 13: шесть языков, пять сетей ---------- */
+/* Шесть боксов в один ряд. На узком экране ряд прокручивается по горизонтали,
+   а не ломается в столбик: владелец сравнивает языки между собой. */
+.step.open.ready{border-color:var(--gold)}
+.st-ready{background:rgba(217,178,106,.14);color:var(--gold2)}
+.pub-wrap{display:flex;flex-direction:column;gap:12px}
+.pub-hint{
+  font-size:12px;line-height:1.55;color:var(--ink3);
+  border-left:2px solid var(--gold);padding:2px 0 2px 10px;
+}
+.pub-row{display:flex;gap:10px;align-items:stretch;overflow-x:auto;padding-bottom:6px}
+.pub-box{
+  flex:1 1 0;min-width:172px;display:flex;flex-direction:column;gap:8px;
+  background:var(--panel2);border:1px solid var(--line);border-radius:12px;
+  padding:12px 10px;
+}
+.pub-head{display:flex;align-items:baseline;justify-content:space-between;gap:6px}
+.pub-lang{font-size:14px;font-weight:700;color:var(--gold2)}
+.pub-code{font-size:11px;color:var(--ink3);text-transform:uppercase;letter-spacing:.5px}
+.pub-file{font-size:11px;color:var(--ink3);word-break:break-all}
+.pub-vis{
+  font-size:11px;line-height:1.4;color:var(--ink3);
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;
+}
+.pub-title{
+  font-size:11px;line-height:1.4;color:var(--ink2);
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;
+  border-top:1px dashed var(--line);padding-top:7px;
+}
+/* Карточка ролика на YouTube — то, что уйдёт вместе с видео. */
+.pub-card{
+  display:flex;flex-direction:column;gap:3px;
+  font-size:10.5px;line-height:1.35;color:var(--ink3);
+}
+.pub-card-row{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pub-card-row:first-child{
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;
+  white-space:normal;color:var(--ink2);
+}
+.pub-chs{display:flex;flex-direction:column;gap:4px;margin:2px 0 4px}
+.pub-ch{
+  display:flex;align-items:center;gap:6px;font-size:12px;color:var(--ink);
+  cursor:pointer;user-select:none;min-height:22px;
+}
+.pub-ch input{width:15px;height:15px;margin:0;accent-color:var(--gold);cursor:pointer}
+.pub-ch.off .pub-name{color:var(--ink3)}
+.pub-name{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pub-state{
+  font-size:10px;padding:1px 5px;border-radius:6px;white-space:nowrap;
+  background:var(--waitbg);color:var(--wait);text-transform:lowercase;
+}
+.pub-url{font-size:11px;padding-left:21px}
+.pub-err{font-size:10px;line-height:1.35;color:var(--fail);padding-left:21px}
+.pub-off{font-size:10px;line-height:1.35;color:var(--ink3);padding-left:21px}
+/* Видимость под конкретной сетью: у TikTok это язык ролика, а не страны. */
+.pub-reach{
+  font-size:10px;line-height:1.35;color:var(--ink3);padding-left:21px;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+}
+/* Ролик уже загружен, но закрыт: последнее слово — в Студии YouTube.
+   Ссылка ведёт прямо в раздел Shorts, где владелец его открывает. */
+.pub-review{font-size:10px;line-height:1.35;color:var(--gold);padding-left:21px;margin-top:2px}
+.pub-chs > a.link{padding-left:21px;font-size:11px}
+.pub-go{margin-top:auto;width:100%;justify-content:center;text-align:center}
+.pub-go:disabled{opacity:.45;cursor:not-allowed}
+
+.quote{
+  background:linear-gradient(180deg,var(--panel2),var(--panel));
+  border-left:3px solid var(--gold);border-radius:10px;padding:14px 16px;margin-bottom:12px;
+}
+.quote .q-text{font-size:15px;line-height:1.6;color:var(--ink)}
+.quote .q-author{margin-top:8px;color:var(--gold2);font-weight:700;font-size:14px}
+.quote .q-src{margin-top:4px;font-size:12px;color:var(--ink3)}
+.quote .q-lang{
+  font-size:11px;text-transform:uppercase;letter-spacing:.6px;
+  color:var(--gold);margin-bottom:6px;
+}
+
+textarea.edit{
+  width:100%;min-height:110px;background:var(--bg);color:var(--ink);
+  border:1px solid var(--line2);border-radius:10px;padding:12px;font:14px/1.55 inherit;resize:vertical;
+}
+textarea.edit::placeholder{color:var(--ink3)}
+
+/* хвост каждого блока: галочка «делать автоматически» и правки владельца */
+.block-opts{
+  margin-top:14px;padding:12px 14px;
+  border:1px dashed var(--line2);border-radius:12px;background:rgba(0,0,0,.18);
+}
+.opts-head{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:10px}
+.opts-hint{font-size:12px;color:var(--ink3)}
+.block-opts textarea.edit{min-height:74px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.btn-ok{border-color:var(--ok);color:var(--ok)}
+.btn-ok:hover{background:var(--okbg)}
+.btn-no{border-color:var(--run);color:var(--run)}
+.btn-no:hover{background:var(--runbg)}
+.btn-fix{border-color:var(--gold);color:var(--gold2)}
+.btn-fix:hover{background:rgba(217,178,106,.12)}
+/* Подсказка над окошком правок и под кнопками «да/нет»: набранный текст
+   стирает placeholder, а вопрос «где сказать, что цитата не та» возникает
+   именно после того, как владелец начал писать (правило 21.10.2026). */
+/* Подсказка блока 0 — бланк из нескольких строк, поэтому переводы строк
+   сохраняются: склеенный в одну строку образец записи читается хуже. */
+.note-hint{display:block;margin:0 0 8px;line-height:1.45;white-space:pre-line}
+.card.approval .q-src{margin-top:8px;font-size:12px;line-height:1.5;color:var(--ink3)}
+
+/* попап подтверждения */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(4,7,12,.72);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:50;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:linear-gradient(180deg,var(--panel2),var(--panel));
+  border:1px solid var(--line2);border-radius:18px;padding:26px;max-width:440px;width:92%;
+  box-shadow:0 24px 60px rgba(0,0,0,.6);
+}
+.modal h2{margin:0 0 8px;font-size:19px;color:var(--gold2)}
+.modal p{margin:0 0 18px;color:var(--ink2);font-size:14px}
+
+/* стрелка между блоками */
+.arrow{height:34px;display:grid;place-items:center;position:relative;opacity:.25;transition:.5s}
+.arrow.live{opacity:1}
+.arrow::before{content:"";position:absolute;top:0;bottom:0;width:2px;background:linear-gradient(180deg,var(--line2),var(--accent));}
+.arrow span{position:relative;background:var(--bg);padding:0 6px;color:var(--accent);font-size:16px;animation:drop 1.1s infinite}
+@keyframes drop{0%{transform:translateY(-3px);opacity:.4}50%{transform:translateY(3px);opacity:1}100%{transform:translateY(-3px);opacity:.4}}
+
+/* подвал */
+.foot{margin-top:26px;display:flex;justify-content:space-between;font-size:12px;color:var(--ink3);flex-wrap:wrap;gap:10px}
+.st-closed{color:var(--wait)}.st-running{color:var(--run)}.st-done{color:var(--ok)}.st-failed{color:var(--fail)}
+
+/* тост */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--panel2);border:1px solid var(--line2);color:var(--ink);
+  padding:12px 20px;border-radius:12px;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;font-size:14px;z-index:60;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* индекс-панель снизу (выпадающие строки) */
+.idx{
+  margin-top:28px;border:1px solid var(--line);border-radius:var(--r);
+  background:linear-gradient(180deg,var(--panel),var(--bg2));box-shadow:var(--shadow);overflow:hidden;
+}
+.idx-head{padding:14px 18px;font-weight:700;color:var(--gold2);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.idx-row{border-bottom:1px solid var(--line)}
+.idx-row:last-child{border-bottom:none}
+.idx-sum{padding:12px 18px;display:flex;align-items:center;gap:12px;cursor:pointer;user-select:none}
+.idx-sum .dot{width:10px;height:10px;border-radius:50%;background:var(--wait)}
+.idx-row.r-running .dot{background:var(--run);animation:pulse 1.4s infinite}
+.idx-row.r-done .dot{background:var(--ok)}
+.idx-row.r-failed .dot{background:var(--fail)}
+.idx-sum .t{flex:1;font-size:14px}
+.idx-sum .s{font-size:12px;color:var(--ink3)}
+.idx-detail{max-height:0;overflow:hidden;transition:max-height .4s;background:rgba(0,0,0,.18)}
+.idx-row.open .idx-detail{max-height:900px}
+.idx-detail ul{margin:0;padding:12px 18px 16px 34px;color:var(--ink2);font-size:13px}
+.idx-detail li{margin:4px 0}
+
+/* ---------- стоп-линии ---------- */
+/* Порог — не ещё один блок: он не «делается», его снимает владелец.
+   Поэтому полоса, пунктир и золото вместо кружка с номером и статуса. */
+.stopline{
+  position:relative;
+  margin:0;padding:14px 18px;
+  border:1px dashed var(--gold);border-left-width:4px;border-radius:12px;
+  background:linear-gradient(90deg,rgba(217,178,106,.13),rgba(217,178,106,.04));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.03);
+}
+.stopline.released{
+  border-color:var(--ok);border-style:solid;
+  background:linear-gradient(90deg,rgba(62,207,142,.10),transparent);
+}
+.stop-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.stop-tag{
+  font-size:11px;font-weight:800;letter-spacing:.9px;text-transform:uppercase;
+  color:#0b0e14;background:var(--gold);padding:4px 9px;border-radius:999px;
+}
+.stopline.released .stop-tag{background:var(--ok)}
+.stop-title{font-weight:700;color:var(--gold2);font-size:14px;flex:1;min-width:180px}
+.stopline.released .stop-title{color:var(--ok)}
+.stop-state{font-size:12px;color:var(--ink2);white-space:nowrap}
+.stop-text{margin-top:8px;font-size:13px;line-height:1.55;color:var(--ink2);max-width:82ch;padding-right:54px}
+.stopline .row{margin-top:10px}
+
+/* ответ владельца: две галочки, примечание и микрофон в правом нижнем углу */
+.stop-answer{
+  display:flex;align-items:center;gap:18px;flex-wrap:wrap;
+  margin-top:12px;padding-right:58px;
+}
+.stop-chk{
+  padding:5px 12px;border:1px solid var(--line2);border-radius:999px;
+  background:var(--panel2);font-weight:700;
+}
+.stop-yes{border-color:rgba(62,207,142,.5)}
+.stop-yes:hover{border-color:var(--ok);background:var(--okbg)}
+.stop-yes input{accent-color:var(--ok)}
+.stop-no{border-color:rgba(255,107,107,.5)}
+.stop-no:hover{border-color:var(--run);background:var(--runbg)}
+.stop-no input{accent-color:var(--run)}
+.stop-hint{font-size:12px;color:var(--ink3);line-height:1.4}
+.stop-voice{font-size:12px;color:var(--gold2);flex-basis:100%;min-height:0}
+.stop-note-box{display:none;margin-top:10px;padding-right:58px}
+.stop-note-box.show{display:block}
+.stop-note-box textarea.edit{min-height:78px}
+.stop-note-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:8px}
+.stop-note-hint{font-size:12px;color:var(--ink3)}
+.btn-send{
+  border-color:var(--gold);background:var(--gold);color:#0b0e14;
+  font-weight:800;letter-spacing:.5px;
+}
+.btn-send:hover{background:var(--gold2);border-color:var(--gold2)}
+.btn-send:disabled{opacity:.55;cursor:default}
+.stop-mic{
+  position:absolute;right:14px;bottom:14px;
+  width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line2);background:var(--panel2);color:var(--ink);
+  font-size:20px;line-height:1;cursor:pointer;display:grid;place-items:center;
+  transition:.15s;
+}
+.stop-mic:hover{border-color:var(--gold);color:var(--gold2)}
+.stop-mic:disabled{opacity:.55;cursor:default}
+.stop-mic.rec{
+  border-color:var(--run);background:var(--runbg);color:var(--run);
+  animation:micPulse 1.2s infinite;
+}
+@keyframes micPulse{
+  0%{box-shadow:0 0 0 0 rgba(255,107,107,.55)}
+  70%{box-shadow:0 0 0 10px rgba(255,107,107,0)}
+  100%{box-shadow:0 0 0 0 rgba(255,107,107,0)}
+}
+.stop-done{margin-top:10px;font-size:13px;color:var(--ok);font-weight:600}
+.stop-record{
+  margin-top:10px;padding:9px 12px;border-left:3px solid var(--run);
+  border-radius:8px;background:var(--runbg);color:var(--ink2);font-size:12.5px;
+}
+.stop-record b{color:var(--run);font-weight:700}
+.stop-record-at{color:var(--ink3)}
+.stop-record-note{margin-top:5px;color:var(--ink);white-space:pre-wrap;word-break:break-word}
+
+@media (max-width:640px){
+  .stop-answer{gap:10px;padding-right:52px}
+  .stop-hint{flex-basis:100%}
+  .stop-note-box{padding-right:0}
+  .stop-mic{width:40px;height:40px;right:10px;bottom:10px}
+}
+
+/* ---------- карта процесса ---------- */
+#process{margin-bottom:22px}
+.proc{
+  border:1px solid var(--line);border-radius:var(--r);
+  background:linear-gradient(180deg,var(--panel),var(--bg2));box-shadow:var(--shadow);
+  overflow:hidden;
+}
+.proc > summary{
+  display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  padding:14px 18px;cursor:pointer;-webkit-user-select:none;user-select:none;list-style:none;
+}
+.proc > summary::-webkit-details-marker{display:none}
+.proc > summary::before{content:"▸";color:var(--gold);transition:.3s;font-size:13px}
+.proc[open] > summary::before{transform:rotate(90deg)}
+/* Подсказка справа: карта свёрнута, пока её не попросят. */
+.proc > summary::after{
+  content:"нажмите, чтобы раскрыть";font-size:12px;color:var(--ink3);
+  border-bottom:1px dotted var(--line2);white-space:nowrap;transition:.2s;
+}
+.proc[open] > summary::after{content:"свернуть"}
+.proc > summary:hover::after{color:var(--gold);border-bottom-color:var(--gold)}
+@media (max-width:640px){ .proc > summary::after{display:none} }
+.proc-title{font-weight:700;color:var(--gold2);font-size:15px}
+.proc-src{margin-left:auto;font-size:12px;color:var(--ink3);font-family:ui-monospace,Consolas,monospace}
+.proc-lead{margin:0 18px 12px;font-size:13.5px;line-height:1.6;color:var(--ink2);max-width:95ch}
+.proc h4{margin:16px 18px 8px;font-size:12px;letter-spacing:.7px;text-transform:uppercase;color:var(--ink3)}
+.proc ol{margin:0 18px 14px;padding-left:22px;color:var(--ink2);font-size:13.5px;line-height:1.6}
+.proc ol li{margin:5px 0}
+.proc-scroll{margin:0 18px 14px;overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+.proc-table{border-collapse:collapse;width:100%;min-width:660px;font-size:13px}
+.proc-table th{
+  text-align:left;padding:9px 12px;color:var(--ink3);font-size:11px;
+  letter-spacing:.6px;text-transform:uppercase;border-bottom:1px solid var(--line);
+  background:rgba(0,0,0,.22);white-space:nowrap;
+}
+.proc-table td{padding:9px 12px;border-bottom:1px solid rgba(42,53,80,.55);color:var(--ink2);vertical-align:top}
+.proc-table tr:last-child td{border-bottom:none}
+.proc-table td.fr-n{color:var(--gold);font-weight:800;white-space:nowrap}
+.proc-table td:first-child + td{color:var(--ink);font-weight:600;white-space:nowrap}
+
+/* строка стоп-линии в индексе */
+.idx-row.idx-stop{background:rgba(217,178,106,.07);border-left:4px solid var(--gold)}
+.idx-row.idx-stop .idx-sum{cursor:default}
+.idx-row.idx-stop .dot{background:var(--gold);border-radius:2px;width:12px;height:3px}
+.idx-row.idx-stop .t{color:var(--gold2);font-weight:700;font-size:13px}
+.idx-row.idx-stop.released{background:rgba(62,207,142,.06);border-left-color:var(--ok)}
+.idx-row.idx-stop.released .dot{background:var(--ok)}
+.idx-row.idx-stop.released .t{color:var(--ok)}
+
+/* широкий бейдж для номеров вроде «11.4» */
+.badge.wide{
+  width:auto;min-width:48px;padding:0 9px;border-radius:999px;
+  font-size:12px;letter-spacing:.3px;
+}
+
+/* ---------- этап 13: сводка по языку и сроки ---------- */
+/* Владелец 2026-10-21: «всё, что опубликовано, должно быть помечено как
+   опубликовано». Считать сети глазами по пяти строкам — значит однажды
+   посчитать неверно, поэтому у каждого языка есть готовое число. */
+.pub-summary{
+  display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;
+  border:1px solid rgba(62,207,142,.35);background:var(--okbg);
+  border-radius:9px;padding:6px 8px;
+}
+.pub-summary.part{border-color:var(--line2);background:var(--waitbg)}
+.pub-summary-n{font-size:12px;font-weight:700;color:var(--ok);white-space:nowrap}
+.pub-summary.part .pub-summary-n{color:var(--gold2)}
+.pub-summary-s{font-size:10.5px;line-height:1.35;color:var(--ink3)}
+.pub-when{
+  font-size:10px;line-height:1.3;color:var(--ink3);
+  align-self:flex-start;margin-left:21px;padding:1px 6px;border-radius:6px;
+  background:var(--waitbg);white-space:nowrap;
+}
+.pub-when.st-done{color:var(--ok);background:var(--okbg)}
+.pub-when.st-running{color:var(--gold2);background:rgba(217,178,106,.14)}
+.pub-when.st-failed{color:var(--fail);background:var(--runbg)}
+.pub-when.st-queued{color:var(--ink3);background:var(--waitbg);opacity:.85}
+.pub-ch input:disabled{cursor:default;opacity:.7}
+
+/* ---------- финишный отчёт под индексом шагов ---------- */
+/* Место снятого блока «Одобрение». Отчёт шире колонки шагов: это сводка
+   выпуска, а не один этап, и сравнивать в ней шесть роликов удобнее
+   таблицей, чем столбиком. */
+.report{margin:26px 0 10px}
+.rep-empty{font-size:13px;color:var(--ink3);padding:14px 18px;border:1px dashed var(--line2);border-radius:12px}
+.rep-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.rep-title{font-size:19px;font-weight:800;color:var(--ink)}
+.rep-ep{font-size:12px;color:var(--ink3);font-variant-numeric:tabular-nums}
+.rep-lead{font-size:12.5px;line-height:1.55;color:var(--ink3);margin:6px 0 14px;max-width:86ch}
+.rep-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:10px;margin-bottom:16px}
+.rep-tile{
+  background:linear-gradient(180deg,var(--panel),var(--bg2));
+  border:1px solid var(--line);border-radius:12px;padding:11px 13px;
+}
+.rep-tile.ok{border-color:rgba(62,207,142,.45)}
+.rep-tile.wait{border-color:var(--line2)}
+.rep-tile.off{opacity:.75}
+.rep-tile-v{font-size:22px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.15}
+.rep-tile.ok .rep-tile-v{color:var(--ok)}
+.rep-tile.wait .rep-tile-v{color:var(--gold2)}
+.rep-tile.off .rep-tile-v{color:var(--ink3)}
+.rep-tile-l{font-size:12px;font-weight:600;color:var(--ink2);margin-top:2px}
+.rep-tile-n{font-size:10.5px;line-height:1.35;color:var(--ink3);margin-top:3px}
+.rep-videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.rep-vid{
+  background:var(--panel2);border:1px solid var(--line);border-radius:12px;
+  padding:12px 13px;display:flex;flex-direction:column;gap:8px;
+}
+.rep-vid-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.rep-vid-name{display:flex;align-items:baseline;gap:7px}
+.rep-vid-lang{font-size:14.5px;font-weight:700;color:var(--gold2)}
+.rep-vid-code{font-size:10.5px;color:var(--ink3);text-transform:uppercase;letter-spacing:.5px}
+.rep-verdict{
+  font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:7px;
+  background:var(--waitbg);color:var(--wait);white-space:nowrap;
+}
+.rep-verdict.ok{background:var(--okbg);color:var(--ok)}
+.rep-verdict.part{background:rgba(217,178,106,.14);color:var(--gold2)}
+.rep-verdict.fail{background:var(--runbg);color:var(--fail)}
+.rep-verdict.none{background:var(--runbg);color:var(--run)}
+.rep-vid-meta{font-size:10.5px;color:var(--ink3)}
+.rep-vid-quote{
+  font-size:11.5px;line-height:1.5;color:var(--ink2);font-style:italic;
+  border-left:2px solid var(--gold);padding-left:9px;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;
+}
+.rep-chs{display:flex;flex-direction:column;gap:3px;border-top:1px dashed var(--line);padding-top:8px}
+.rep-ch{display:flex;align-items:baseline;gap:7px;font-size:11.5px;color:var(--ink)}
+.rep-ch-name{min-width:70px;color:var(--ink2)}
+.rep-ch-state{color:var(--ink3);font-variant-numeric:tabular-nums}
+.rep-ch.ok .rep-ch-state{color:var(--ok)}
+.rep-ch.fail .rep-ch-state,.rep-ch.fail .rep-ch-name{color:var(--fail)}
+.rep-ch.off .rep-ch-name,.rep-ch.off .rep-ch-state{color:var(--ink3);opacity:.8}
+.rep-ch-extra{font-size:10px;color:var(--ink3);flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rep-ch-reason{font-size:10px;color:var(--fail);flex-basis:100%;margin:2px 0 0 70px;line-height:1.4}
+a.rep-ch-link{color:var(--accent);text-decoration:none;font-size:11px;margin-left:auto}
+a.rep-ch-link:hover{text-decoration:underline}
+.rep-notes{
+  margin:14px 0 0;padding:0 0 0 18px;font-size:11.5px;line-height:1.6;color:var(--ink3);
+}
+.rep-notes li{margin-bottom:3px}
+.rep-notes li::marker{color:var(--gold)}
+
+/* ---------- документы шага (scenario.md, idea.md) ---------- */
+/* Раньше markdown вываливался в карточку как есть: решётки, палки таблиц,
+   звёздочки. Владелец читал разметку вместо раскадровки (22.10.2026). */
+.v.md{display:block;line-height:1.6}
+.v.md .md-h{margin:16px 0 6px;font-size:13.5px;line-height:1.35;color:var(--ink);letter-spacing:.2px}
+.v.md .md-h:first-child{margin-top:0}
+.v.md h4.md-h{font-size:12.5px;color:var(--ink2)}
+.v.md h5.md-h,.v.md h6.md-h{font-size:12px;color:var(--ink3)}
+.v.md .md-p{margin:0 0 8px}
+.v.md .md-list{margin:0 0 10px;padding-left:18px}
+.v.md .md-list li{margin-bottom:3px}
+.v.md .md-list li::marker{color:var(--gold)}
+.v.md .md-q{margin:0 0 10px;padding-left:10px;border-left:2px solid var(--gold);color:var(--ink2)}
+.v.md .md-code{margin:0 0 10px;padding:9px 11px;border:1px solid var(--line);border-radius:8px;
+  background:rgba(255,255,255,.03);font-size:11.5px;line-height:1.55;color:var(--ink2);
+  white-space:pre-wrap;word-break:break-word}
+.v.md code{padding:1px 4px;border-radius:4px;background:rgba(255,255,255,.06);
+  font-size:11.5px;color:var(--ink)}
+.v.md .md-table{overflow-x:auto;margin:0 0 12px;border:1px solid var(--line);border-radius:9px}
+.v.md table{border-collapse:collapse;width:auto;min-width:100%;font-size:11.5px}
+.v.md th,.v.md td{padding:6px 9px;text-align:left;vertical-align:top;
+  border-bottom:1px solid var(--line)}
+.v.md th{background:rgba(255,255,255,.04);color:var(--ink2);font-weight:600;
+  white-space:nowrap}
+/* Колонки не сжимаются до столбика букв: таблица шире карточки уезжает в
+   горизонтальную прокрутку, а не ломает слова пополам (22.10.2026). */
+.v.md td{min-width:96px;word-break:normal;overflow-wrap:normal}
+.v.md th:first-child,.v.md td:first-child{white-space:nowrap;min-width:0}
+.v.md tbody tr:last-child td{border-bottom:0}
+
+/* ---------- «Вчера»: прошлый выпуск по кнопке ---------- */
+/* Владелец 27.10.2026: вчерашняя цитата и её ролики занимали все этапы
+   сегодняшнего выпуска. Прошлое теперь открывается кнопкой «Вчера» и живёт
+   своей карточкой: сегодняшние этапы принадлежат сегодняшнему дню. */
+.yesterday{margin:26px 0 10px;border:1px solid var(--line);border-radius:14px;
+  background:linear-gradient(180deg,var(--panel),var(--bg2));padding:16px 18px}
+.yesterday[hidden]{display:none}
+.y-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+  flex-wrap:wrap;margin-bottom:10px}
+.y-title{font-size:17px;font-weight:800;color:var(--ink)}
+.y-ep{font-size:12px;color:var(--ink3);font-variant-numeric:tabular-nums}
+.y-quote{font-size:15px;line-height:1.5;color:var(--ink);margin:0 0 4px}
+.y-src{font-size:12.5px;color:var(--ink3);margin:0 0 12px}
+/* Ролик ограничен по высоте, а не по ширине: вертикальный 9:16 при ширине
+   430 px занимает 764 px и выталкивает цитату и подпись за экран. Карточка
+   прошлого выпуска должна читаться целиком, без прокрутки внутри страницы. */
+.y-video{width:auto;max-width:100%;max-height:min(62vh,560px);border-radius:12px;
+  border:1px solid var(--line);display:block;background:#000}
+.y-meta{font-size:12.5px;color:var(--ink3);margin-top:10px;line-height:1.55}
+
+/* ---------- полоса дней: сегодня · вчера · 2 дня назад … ---------- */
+/* Владелец 27.10.2026: полоса переключений на панель прошлых дней исчезла из
+   шапки. Она рисовалась скриптом в пустом <nav> **вне** шапки, а пустой <nav>
+   прятался правилом `.online-nav:empty{display:none}`: не загрузился или
+   упал online.js — и полоса пропадала молча, без единой ошибки на экране.
+   Теперь та же разметка приходит с сервера внутри `<header class="topbar">` и
+   есть даже тогда, когда не выполнился ни один скрипт. Один компонент на обе
+   панели: живая (эта) и её публичная копия. */
+.daystrip{display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+  padding-top:12px;border-top:1px solid var(--line)}
+.daystrip-label{font-size:11px;letter-spacing:.6px;text-transform:uppercase;
+  color:var(--ink3);margin-right:4px}
+.day-chip{display:inline-flex;align-items:center;gap:6px;padding:6px 11px;
+  border:1px solid var(--line);border-radius:999px;color:var(--ink2);
+  text-decoration:none;font-size:13px;line-height:1;transition:.15s}
+.day-chip:hover{border-color:var(--gold);color:var(--gold2)}
+.day-chip.current{border-color:var(--ok);color:var(--ok);background:var(--okbg)}
+.day-chip.empty{color:var(--ink3);border-style:dashed}
+@media (max-width:640px){
+  .daystrip{gap:6px}
+  .day-chip{padding:5px 9px;font-size:12px}
+}

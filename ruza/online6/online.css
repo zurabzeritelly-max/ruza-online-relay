@@ -1,0 +1,112 @@
+/* Публичная копия монтажной панели: только просмотр.
+   Стили панели остаются прежними (landing.css); здесь — то, что отличает
+   страницу-зеркало от живой панели: знак ONLINE, полоса дней и снятые
+   управляющие элементы. */
+
+body.online {
+  --on: #5fd6a0;
+  --onbg: rgba(95, 214, 160, .12);
+}
+
+/* Знак «онлайн» в шапке: зелёная точка, как у живого статуса. */
+.online-flag {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 10px;
+  border: 1px solid var(--on);
+  border-radius: 999px;
+  color: var(--on);
+  background: var(--onbg);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+.online-flag::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--on);
+  box-shadow: 0 0 0 0 rgba(95, 214, 160, .55);
+  animation: onlinePulse 1.8s infinite;
+}
+@keyframes onlinePulse {
+  0%   { box-shadow: 0 0 0 0 rgba(95, 214, 160, .55); }
+  70%  { box-shadow: 0 0 0 8px rgba(95, 214, 160, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(95, 214, 160, 0); }
+}
+
+/* Строка под шапкой: что это за страница и за какой день. */
+.online-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(0, 0, 0, .18);
+  color: var(--ink3);
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+.online-slot {
+  color: var(--gold2);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Полоса дней (`.daystrip`, `.day-chip`) живёт в landing.css: она общая с
+   живой панелью, и здесь её правил больше нет. Заодно убрано правило,
+   прятавшее пустую полосу по селектору «элемент без детей»: именно оно и
+   делало блок невидимым, когда скрипт, который его рисовал, не выполнялся. */
+
+/* Управляющие элементы живой панели на публичной копии не показываем:
+   кнопки одобрения, сохранения и снятия стоп-линий здесь не нажимаются.
+
+   Владелец 21.10.2026: на СЕГОДНЯШНЕЙ странице согласие должно нажиматься —
+   с телефона он отвечает «да / нет» по каждому шагу, а ответ уходит в
+   answer.php и доезжает до машины владельца. Поэтому всё, что относится к
+   органам управления, снимается только в АРХИВЕ: история уже случилась. */
+body.online.archive #modeBox { display: none !important; }
+body.online.archive .block-opts .opts-head,
+body.online.archive .block-opts .row { display: none !important; }
+body.online.archive .stopline .row { display: none !important; }
+body.online.archive .modal-mask { display: none !important; }
+/* Окошко правки в архиве — прочитанное, не поле ввода. */
+body.online.archive textarea.edit {
+  background: transparent;
+  border-color: var(--line);
+  cursor: default;
+  resize: none;
+}
+/* На сегодняшней странице все органы управления выглядят и работают как на
+   живой панели: примечание к стоп-линии, примечание к шагу, текст озвучки. */
+body.online:not(.archive) textarea.stop-note,
+body.online:not(.archive) textarea.edit {
+  background: var(--bg);
+  border-color: var(--line2);
+  cursor: text;
+  resize: vertical;
+}
+body.online .online-note .k { color: var(--gold2); }
+
+/* Архив отвечает «только просмотр»: органы управления стоп-линией сняты. */
+body.online.archive .stop-answer,
+body.online.archive .stop-note-box,
+body.online.archive .stop-mic,
+body.online.archive .stop-voice { display: none !important; }
+
+/* Кнопка «Обновить» остаётся — это чтение, не управление.
+   Кнопка публикации тоже остаётся и видна: она показывает, что публикация
+   есть, но в публичной копии выключена (JS ставит disabled и подпись). */
+body.online.archive .btn-ok:not(.pub-go),
+body.online.archive .btn-no { display: none !important; }
+
+@media (max-width: 640px) {
+  .online-line { font-size: 12px; padding: 9px 11px; }
+}

@@ -1,0 +1,2002 @@
+{
+  "title": "Выпуск · 2026-11-01-oscar-wilde",
+  "mode": "auto",
+  "agent": {
+    "name": "Руза",
+    "full_name": "Руза Баруз",
+    "panel": "Монтажная панель агента Руза",
+    "avatar": "../online/assets/d59a239f5f306117408a.jpg"
+  },
+  "blocks": [
+    {
+      "id": "idea",
+      "title": "Идея",
+      "subtitle": "о чём выпуск · зритель · критерий «удался»",
+      "badge": "0",
+      "status": "done",
+      "progress": 100,
+      "log": [
+        "цитата дня — «Надеюсь, вы не вели двойную жизнь…», Оскар Уайльд; владелец одобрил в чате (01.11 19:40), артефакт: 08-Social_Media/releases/2026-11-01-oscar-wilde.json"
+      ],
+      "content": [
+        {
+          "type": "text",
+          "label": "idea.md",
+          "text": "Блок 0 не заполнен. Напишите в примечании свою цитату и автора и нажмите «✎ Исправить» — выпуск соберётся из неё. Без цитаты выпуск берётся из графика на этот день."
+        }
+      ],
+      "auto": true,
+      "approved_at": "по умолчанию",
+      "note": "цитата выбрана подбором и принята владельцем; своей записи в блоке 0 не было",
+      "approval": true,
+      "note_hint": "Своя цитата: напишите здесь текст и автора и нажмите «✎ Исправить».\nНапример:\nЦитата: Мысль, которая вам нравится\nАвтор: Лев Толстой\nИсточник: «Война и мир» (можно не писать)\nВаша цитата главнее графика на этот день: выпуск соберётся из неё, а расписание не спросится.",
+      "approval_hint": "«✎ Исправить» здесь — не просьба агенту, а команда: цитата из примечания встаёт в основу выпуска, расписание на этот день отменяется, и сборка идёт заново с этапа 1.",
+      "agent_step": false
+    },
+    {
+      "id": "prepare",
+      "title": "Цитата на пяти языках",
+      "subtitle": "ru — мастер + en · de · fr · hi · zh-CN",
+      "badge": "1",
+      "status": "done",
+      "progress": 100,
+      "log": [
+        "владелец одобрил через лендинг (2026-11-01 02:07)",
+        "работа по шагу пошла (до «voice» включительно)",
+        "владелец одобрил через лендинг (2026-11-01 02:07)",
+        "выпуск уже идёт (процесс 1008)",
+        "делать автоматически",
+        "делать пошагово",
+        "делать автоматически",
+        "делать автоматически",
+        "владелец одобрил через лендинг (2026-11-01 02:07)",
+        "выпуск уже идёт (процесс 1008)",
+        "платные стадии не запускались: цитата ждёт слова владельца (ждёт одобрения цитаты на монтажной панели: платные стадии не запускались (lipsync, render, verify))",
+        "уже на диске: the manifest is already on disk",
+        "владелец в чате: «русскую цитату услышал можно продолжать» (01.11 19:40); отметка одобрения записана в манифест"
+      ],
+      "content": [
+        {
+          "type": "quote",
+          "text": "Надеюсь, вы не вели двойную жизнь, притворяясь злым и будучи добрым всё это время.",
+          "author": "Оскар Уайльд",
+          "source": "Важность быть серьезным",
+          "order": "1 · русский мастер",
+          "master": true,
+          "href": "../../02-Knowledge_Base/quotes.db"
+        },
+        {
+          "type": "quote",
+          "lang": "en",
+          "order": "2 · перевод",
+          "text": "I hope you haven't been leading a double life, pretending to be wicked and being really good all the time.",
+          "author": "Oscar Wilde",
+          "source": "The Importance of Being Earnest"
+        },
+        {
+          "type": "quote",
+          "lang": "de",
+          "order": "2 · перевод",
+          "text": "Ich hoffe, Sie haben kein Doppelleben geführt, indem Sie böse getan haben und die ganze Zeit wirklich gut waren.",
+          "author": "Oscar Wilde",
+          "source": "Die Wichtigkeit, ernst zu sein"
+        },
+        {
+          "type": "quote",
+          "lang": "fr",
+          "order": "2 · перевод",
+          "text": "J'espère que vous n'avez pas mené une double vie, prétendant être méchant tout en étant vraiment bon tout le temps.",
+          "author": "Oscar Wilde",
+          "source": "L'Importance d'être constant"
+        },
+        {
+          "type": "quote",
+          "lang": "hi",
+          "order": "2 · перевод",
+          "text": "मुझे आशा है कि आप एक डबल जीवन नहीं जी रहे थे, बुरे होने का नाटक करते हुए और इस पूरे समय वास्तव में अच्छे रहे।",
+          "author": "ऑस्कर वाइल्ड",
+          "source": "गंभीर होने का महत्व"
+        },
+        {
+          "type": "quote",
+          "lang": "zh-CN",
+          "order": "2 · перевод",
+          "text": "我希望你没有过双重生活，假装邪恶而实际上一直是善良的。",
+          "author": "奥斯卡·王尔德",
+          "source": "认真的重要性"
+        },
+        {
+          "type": "files",
+          "items": [
+            {
+              "label": "props.json",
+              "name": "props.json"
+            }
+          ]
+        },
+        {
+          "type": "editable",
+          "label": "narration.txt",
+          "value": "Надеюсь, вы не вели двойную жизнь, притворяясь злым и будучи добрым всё это время.\n\nАвтор — Оскар Уайльд."
+        }
+      ],
+      "auto": true,
+      "approved_at": "2026-11-01T16:29:59Z",
+      "note": "цитата одобрена владельцем 01.11, сборка доведена до приёмки",
+      "approval": true,
+      "note_hint": "Не нравится цитата? Напишите здесь, что именно не так и какую хотите вместо неё, и нажмите «✕ Не одобряю» ниже — сборка не начнётся, а замечание уйдёт агенту.",
+      "approval_hint": "Пока здесь нет «✔ Одобряю», выпуск не собирается: озвучка и монтаж стоят на паузе. «✕ Не одобряю» с примечанием означает «цитата не та» — вместо неё будет найдена другая.",
+      "agent_step": false
+    },
+    {
+      "id": "voice",
+      "title": "Звуковые дорожки",
+      "subtitle": "русский мастер + пять переводов, одним голосом",
+      "badge": "2",
+      "status": "done",
+      "progress": 100,
+      "log": [
+        "владелец одобрил через лендинг (2026-11-01 02:07)",
+        "выпуск уже идёт (процесс 1008)",
+        "делать автоматически",
+        "делать автоматически",
+        "владелец снял одобрение (2026-11-01 02:08)",
+        "владелец снял одобрение (2026-11-01 02:08)",
+        "делать пошагово",
+        "делать автоматически",
+        "правки владельца сохранены",
+        "задача №32 на переделку (Звуковые дорожки): Нет звуковой дорожки на русском языке, надо исправить",
+        "сверка 01.11 17:26: шесть дорожек на диске, русский мастер проверен расшифровкой (9,5 с); шаги ниже сброшены в очередь"
+      ],
+      "content": [
+        {
+          "type": "audio",
+          "lang": "ru",
+          "active": true,
+          "label": "Озвучка Рузы на русском",
+          "order": "1 · русский мастер",
+          "master": true,
+          "seconds": null,
+          "src": "../online/assets/0543252eb802f96043b3.mp3",
+          "href": "../online/assets/0543252eb802f96043b3.mp3"
+        },
+        {
+          "type": "audio",
+          "lang": "en",
+          "active": true,
+          "label": "Озвучка Рузы на английском",
+          "order": "2 · перевод",
+          "master": false,
+          "seconds": 9.482,
+          "src": "../online/assets/f6f2f94bf2a49ecb79cc.mp3",
+          "href": "../online/assets/f6f2f94bf2a49ecb79cc.mp3"
+        },
+        {
+          "type": "audio",
+          "lang": "de",
+          "active": true,
+          "label": "Озвучка Рузы на немецком",
+          "order": "2 · перевод",
+          "master": false,
+          "seconds": 10.188,
+          "src": "../online/assets/244b3682473e858e34ca.mp3",
+          "href": "../online/assets/244b3682473e858e34ca.mp3"
+        },
+        {
+          "type": "audio",
+          "lang": "fr",
+          "active": true,
+          "label": "Озвучка Рузы на французском",
+          "order": "2 · перевод",
+          "master": false,
+          "seconds": 11.572,
+          "src": "../online/assets/bf9875ae0437cca29ba2.mp3",
+          "href": "../online/assets/bf9875ae0437cca29ba2.mp3"
+        },
+        {
+          "type": "audio",
+          "lang": "hi",
+          "active": true,
+          "label": "Озвучка Рузы на хинди",
+          "order": "2 · перевод",
+          "master": false,
+          "seconds": 13.531,
+          "src": "../online/assets/bd2cefe2d8207f45a78b.mp3",
+          "href": "../online/assets/bd2cefe2d8207f45a78b.mp3"
+        },
+        {
+          "type": "audio",
+          "lang": "zh-CN",
+          "active": true,
+          "label": "Озвучка Рузы на китайском",
+          "order": "2 · перевод",
+          "master": false,
+          "seconds": 9.822,
+          "src": "../online/assets/3cc700812bff46c0d3b2.mp3",
+          "href": "../online/assets/3cc700812bff46c0d3b2.mp3"
+        }
+      ],
+      "auto": true,
+      "note": "шесть дорожек на диске; русский мастер перезаписан и проверен расшифровкой — 9,5 с",
+      "approval_withdrawn": true,
+      "started_at": 1793543294,
+      "approval": true,
+      "set": {
+        "have": 6,
+        "total": 6,
+        "missing": []
+      },
+      "note_hint": "Правки, дополнения, замечания, предложения по этому шагу — агент прочтёт их перед работой.",
+      "approval_hint": "Ваш ответ на этом шаге: «✔ Одобряю» записывает согласие, «✕ Не одобряю» возвращает шаг агенту вместе с примечанием внизу.",
+      "agent_step": false
+    },
+    {
+      "id": "scenario",
+      "title": "Сценарий",
+      "subtitle": "раскадровка под готовые дорожки",
+      "badge": "3",
+      "status": "queued",
+      "progress": 0,
+      "log": [
+        "делать автоматически"
+      ],
+      "content": [
+        {
+          "type": "text",
+          "label": "scenario.md",
+          "text": "Сценарий ещё не написан. Раскадровка строится под готовые дорожки этапа 2, а не наоборот."
+        }
+      ],
+      "auto": true,
+      "approved_at": "по умолчанию",
+      "note": "",
+      "approval": true,
+      "note_hint": "Правки, дополнения, замечания, предложения по этому шагу — агент прочтёт их перед работой.",
+      "approval_hint": "Ваш ответ на этом шаге: «✔ Одобряю» записывает согласие, «✕ Не одобряю» возвращает шаг агенту вместе с примечанием внизу.",
+      "agent_step": true
+    },
+    {
+      "id": "plates",
+      "title": "Белые плашки",
+      "subtitle": "02 канон · 03 и 04 — белое место под эпоху",
+      "badge": "4",
+      "status": "done",
+      "progress": 100,
+      "log": [
+        "делать автоматически",
+        "шаг выполнен агентом; артефакт: ../../11-Media/video/ruza-multilingual-pilot/2026-11-01-oscar-wilde/references/02-character-studio.png; канон персонажа и белые плашки — кадр 02"
+      ],
+      "content": [
+        {
+          "type": "images",
+          "items": [
+            {
+              "label": "02 · канон персонажа — не меняется",
+              "size": "941×1672",
+              "src": "../online/assets/9b3542f8c550c72823fd.png"
+            }
+          ]
+        },
+        {
+          "type": "images",
+          "items": [
+            {
+              "label": "03-portal-opening-plate",
+              "size": "941×1672",
+              "src": "../online/assets/533ca304a3d4e44cc8c1.png"
+            },
+            {
+              "label": "04-arrival-plate",
+              "size": "941×1672",
+              "src": "../online/assets/91a01818b125ad9dfcc5.png"
+            }
+          ]
+        }
+      ],
+      "auto": true,
+      "approved_at": "по умолчанию",
+      "note": "канон персонажа и белые плашки — кадр 02",
+      "approval": true,
+      "note_hint": "Правки, дополнения, замечания, предложения по этому шагу — агент прочтёт их перед работой.",
+      "approval_hint": "Ваш ответ на этом шаге: «✔ Одобряю» записывает согласие, «✕ Не одобряю» возвращает шаг агенту вместе с примечанием внизу.",
+      "agent_step": true
+    },
+    {
+      "id": "world",
+      "title": "Фон эпохи",
+      "subtitle": "01 мир — основа для 03, 04 и 05",
+      "badge": "5",
+      "status": "done",
+      "progress": 100,
+      "log": [
+        "делать автоматически",
+        "шаг выполнен агентом; артефакт: ../../11-Media/video/ruza-multilingual-pilot/2026-11-01-oscar-wilde/references/01-world-oscar-wilde.png; фон эпохи — кадр 01 из набора"
+      ],
+      "content": [
+        {
+          "type": "images",
+          "items": [
+            {
+              "label": "01 · Мир эпохи — не вставляется в ролик",
+              "size": "1080×1920",
+              "src": "../online/assets/2a34dfe1ce36904d9419.png"
+            }
+          ]
+        }
+      ],
+      "auto": true,
+      "approved_at": "по умолчанию",
+      "note": "фон эпохи — кадр 01 из набора",
+      "approval": true,
+      "note_hint": "Правки, дополнения, замечания, предложения по этому шагу — агент прочтёт их перед работой.",
+      "approval_hint": "Ваш ответ на этом шаге: «✔ Одобряю» записывает согласие, «✕ Не одобряю» возвращает шаг агенту вместе с примечанием внизу.",
+      "agent_step": true
+    },
+    {
+      "id": "portal-open",
+      "title": "Портал открывается",
+      "subtitle": "03 = плашка 03 + фон 01",
+      "badge": "6",
+      "status": "done",
+      "progress": 100,
+      "log": [
+        "делать автоматически",
+        "шаг выполнен агентом; артефакт: ../../11-Media/video/ruza-multilingual-pilot/2026-11-01-oscar-wilde/references/03-portal-opening-oscar-wilde.png; портал открывается — кадр 03"
+      ],
+      "content": [
+        {
+          "type": "images",
+          "items": [
+            {
+              "label": "03 · Портал открывается",
+              "size": "941×1672",
+              "src": "../online/assets/37b58a37085accb9ef62.png"
+            }
+          ]
+        }
+      ],
+      "auto": true,
+      "approved_at": "по умолчанию",
+      "note": "портал открывается — кадр 03",
+      "approval": true,
+      "note_hint": "Правки, дополнения, замечания, предложения по этому шагу — агент прочтёт их перед работой.",
+      "approval_hint": "Ваш ответ на этом шаге: «✔ Одобряю» записывает согласие, «✕ Не одобряю» возвращает шаг агенту вместе с примечанием внизу.",
+      "agent_step": true
+    },
+    {
+      "id": "arrival",
+      "title": "Портал раскрыт",
+      "subtitle": "04 = плашка 04 + фон 01",
+      "badge": "7",
+      "status": "done",
+      "progress": 100,
+      "log": [
+        "делать автоматически",
+        "шаг выполнен агентом; артефакт: ../../11-Media/video/ruza-multilingual-pilot/2026-11-01-oscar-wilde/references/04-arrival-oscar-wilde.png; пришла, весь кадр эпоха — кадр 04"
+      ],
+      "content": [
+        {
+          "type": "images",
+          "items": [
+            {
+              "label": "04 · Пришла: весь кадр — эпоха",
+              "size": "941×1672",
+              "src": "../online/assets/24be7e5b4411ef660e67.png"
+            }
+          ]
+        }
+      ],
+      "auto": true,
+      "approved_at": "по умолчанию",
+      "note": "пришла, весь кадр эпоха — кадр 04",
+      "approval": true,
+      "note_hint": "Правки, дополнения, замечания, предложения по этому шагу — агент прочтёт их перед работой.",
+      "approval_hint": "Ваш ответ на этом шаге: «✔ Одобряю» записывает согласие, «✕ Не одобряю» возвращает шаг агенту вместе с примечанием внизу.",
+      "agent_step": true
+    },
+    {
+      "id": "speech",
+      "title": "Говорит",
+      "subtitle": "05 = канон 02 + фон 01 без размытия",
+      "badge": "8",
+      "status": "done",
+      "progress": 100,
+      "log": [
+        "делать автоматически",
+        "делать автоматически",
+        "делать автоматически",
+        "правки владельца сохранены",
+        "задача №26 на переделку (Говорит): фон за Рузой не должен быть размытым в последней опорной картинке",
+        "владелец снял одобрение (2026-11-01 02:07)",
+        "правки владельца сохранены",
+        "задача №27 на переделку (Говорит): 06 подмигивание сделай с помощью оживления лица и живое подмигивание (seedenc 2.0)",
+        "правки владельца сохранены",
+        "задача №28 на переделку (Говорит): 06 подмигивание Для Seedance в режиме «оживления» фото главное — не переописывать внешность, а задать микро-движения …",
+        "шаг выполнен агентом; артефакт: ../../11-Media/video/ruza-multilingual-pilot/2026-11-01-oscar-wilde/references/05-speech-oscar-wilde.png; говорит, поясной план — кадр 05"
+      ],
+      "content": [
+        {
+          "type": "images",
+          "items": [
+            {
+              "label": "05 · Говорит: поясной план",
+              "size": "941×1672",
+              "src": "../online/assets/604dbb2a3e00c50fc5c4.png"
+            }
+          ]
+        },
+        {
+          "type": "images",
+          "items": [
+            {
+              "label": "06 · портрет автора — Оскар Уайльд",
+              "size": "1100×1100",
+              "src": "../online/assets/9617812136801da3e21a.jpg"
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "label": "06 · Оскар Уайльд подмигивает",
+          "src": "../online/assets/bde3db02c200fa498f51.mp4",
+          "href": "../online/assets/bde3db02c200fa498f51.mp4"
+        }
+      ],
+      "auto": true,
+      "note": "говорит, поясной план — кадр 05",
+      "approval_withdrawn": true,
+      "approval": true,
+      "set": {
+        "have": 2,
+        "total": 2,
+        "missing": []
+      },
+      "note_hint": "Правки, дополнения, замечания, предложения по этому шагу — агент прочтёт их перед работой.",
+      "approval_hint": "Ваш ответ на этом шаге: «✔ Одобряю» записывает согласие, «✕ Не одобряю» возвращает шаг агенту вместе с примечанием внизу.",
+      "agent_step": true
+    },
+    {
+      "id": "takes",
+      "title": "Генерация видео",
+      "subtitle": "image-to-video из принятых 03 · 04 · 05",
+      "badge": "9",
+      "status": "done",
+      "progress": 100,
+      "log": [
+        "делать автоматически",
+        "шаг выполнен агентом; артефакт: ../../11-Media/video/ruza-multilingual-pilot/2026-11-01-oscar-wilde/takes/walk.mp4; проход 02→05 на диске"
+      ],
+      "content": [
+        {
+          "type": "video",
+          "label": "ролик · walk",
+          "src": "../online/assets/416f0a0ae70fca3ce32f.mp4",
+          "href": "../online/assets/416f0a0ae70fca3ce32f.mp4"
+        }
+      ],
+      "auto": true,
+      "approved_at": "по умолчанию",
+      "note": "проход 02→05 на диске",
+      "approval": true,
+      "set": {
+        "have": 6,
+        "total": 6,
+        "missing": []
+      },
+      "note_hint": "Правки, дополнения, замечания, предложения по этому шагу — агент прочтёт их перед работой.",
+      "approval_hint": "Ваш ответ на этом шаге: «✔ Одобряю» записывает согласие, «✕ Не одобряю» возвращает шаг агенту вместе с примечанием внизу.",
+      "agent_step": true
+    },
+    {
+      "id": "lipsync",
+      "title": "Липсинк",
+      "subtitle": "под русский мастер из этапа 2",
+      "badge": "10",
+      "status": "done",
+      "progress": 100,
+      "log": [
+        "делать автоматически",
+        "делать пошагово",
+        "правки владельца сохранены",
+        "задача №29 на переделку (Липсинк): удали из ролика непонятно откуда появляющийся пергамент с символом сторон света. Данного фонового рисунка не должно б…",
+        "устарело: «voice» переделывается",
+        "уже на диске: already on disk under the hash the manifest records"
+      ],
+      "content": [
+        {
+          "type": "video",
+          "label": "единый ролик с липсинком · ru",
+          "src": "../online/assets/97fb22483e8d3a0d5170.mp4",
+          "href": "../online/assets/97fb22483e8d3a0d5170.mp4"
+        },
+        {
+          "type": "video",
+          "label": "липсинк · de-film",
+          "src": "../online/assets/d145705cf24982558c4d.mp4",
+          "href": "../online/assets/d145705cf24982558c4d.mp4"
+        },
+        {
+          "type": "video",
+          "label": "липсинк · en-film",
+          "src": "../online/assets/4ce515139b49199241f7.mp4",
+          "href": "../online/assets/4ce515139b49199241f7.mp4"
+        },
+        {
+          "type": "video",
+          "label": "липсинк · face-de",
+          "src": "../online/assets/3aa52c7dd2f79c674773.mp4",
+          "href": "../online/assets/3aa52c7dd2f79c674773.mp4"
+        },
+        {
+          "type": "video",
+          "label": "липсинк · face-en",
+          "src": "../online/assets/b7ea63f90a5a2f67fa69.mp4",
+          "href": "../online/assets/b7ea63f90a5a2f67fa69.mp4"
+        },
+        {
+          "type": "video",
+          "label": "липсинк · face-fr",
+          "src": "../online/assets/2ee0f036439ff64848c5.mp4",
+          "href": "../online/assets/2ee0f036439ff64848c5.mp4"
+        },
+        {
+          "type": "video",
+          "label": "липсинк · face-hi",
+          "src": "../online/assets/f3274982318cd92f5196.mp4",
+          "href": "../online/assets/f3274982318cd92f5196.mp4"
+        },
+        {
+          "type": "video",
+          "label": "липсинк · face-zh-CN",
+          "src": "../online/assets/4501e26518011c05d367.mp4",
+          "href": "../online/assets/4501e26518011c05d367.mp4"
+        },
+        {
+          "type": "video",
+          "label": "липсинк · fr-film",
+          "src": "../online/assets/20fb8d6e14fe486edf59.mp4",
+          "href": "../online/assets/20fb8d6e14fe486edf59.mp4"
+        },
+        {
+          "type": "video",
+          "label": "липсинк · hi-film",
+          "src": "../online/assets/7da035507e1d48c583be.mp4",
+          "href": "../online/assets/7da035507e1d48c583be.mp4"
+        },
+        {
+          "type": "video",
+          "label": "липсинк · zh-CN-film",
+          "src": "../online/assets/764cbd5fac246a3ad34b.mp4",
+          "href": "../online/assets/764cbd5fac246a3ad34b.mp4"
+        }
+      ],
+      "auto": true,
+      "note": "пергамент убран из кадра: проход 02→05 пересобран с липсинком заново",
+      "approval": false,
+      "note_hint": "Правки, дополнения, замечания, предложения по этому шагу — агент прочтёт их перед работой.",
+      "approval_hint": "Ваш ответ на этом шаге: «✔ Одобряю» записывает согласие, «✕ Не одобряю» возвращает шаг агенту вместе с примечанием внизу.",
+      "agent_step": false
+    },
+    {
+      "id": "render",
+      "title": "Карты и сборка",
+      "subtitle": "старт-карта · финальная карта · episode-ru.mp4",
+      "badge": "11",
+      "status": "done",
+      "progress": 100,
+      "log": [
+        "делать автоматически",
+        "правки владельца сохранены",
+        "задача №30 на переделку (Карты и сборка): удали из ролика непонятно откуда появляющийся пергамент с символом сторон света. Данного фонового рисунка не должно б…",
+        "правки владельца сохранены",
+        "задача №31 на переделку (Карты и сборка): исправь подмигивание Оскара Уалда, через Seedanc по промту, который у тебя записан в памяти",
+        "устарело: «voice» переделывается",
+        "правки владельца сохранены"
+      ],
+      "content": [
+        {
+          "type": "video",
+          "label": "episode.mp4",
+          "src": "../online/assets/a136dc6ef665b47bd33f.mp4",
+          "href": "../online/assets/a136dc6ef665b47bd33f.mp4"
+        },
+        {
+          "type": "video",
+          "label": "портрет автора · подмигивание",
+          "src": "../online/assets/bde3db02c200fa498f51.mp4",
+          "href": "../online/assets/bde3db02c200fa498f51.mp4"
+        }
+      ],
+      "auto": true,
+      "note": "подмигивание переснято — дубль kl2, 72 кадра / 3,000 с; мастер 12,544 с и пять версий пересобраны",
+      "approval": false,
+      "note_hint": "Правки, дополнения, замечания, предложения по этому шагу — агент прочтёт их перед работой.",
+      "approval_hint": "Ваш ответ на этом шаге: «✔ Одобряю» записывает согласие, «✕ Не одобряю» возвращает шаг агенту вместе с примечанием внизу.",
+      "agent_step": false
+    },
+    {
+      "id": "verify",
+      "title": "Приёмка",
+      "subtitle": "замеры по готовому файлу",
+      "badge": "11.4",
+      "status": "done",
+      "progress": 100,
+      "log": [
+        "делать автоматически",
+        "устарело: «voice» переделывается"
+      ],
+      "content": [
+        {
+          "type": "files",
+          "items": [
+            {
+              "label": "2026-10-22-oscar-wilde-render",
+              "name": "Приёмка 11.4 — замеры по готовому русскому ролику"
+            },
+            {
+              "label": "2026-10-22-oscar-wilde.catchup",
+              "name": "2026-10-22-oscar-wilde.catchup"
+            },
+            {
+              "label": "2026-10-23-fedor-dostoevskiy.catchup",
+              "name": "2026-10-23-fedor-dostoevskiy.catchup"
+            },
+            {
+              "label": "2026-10-24-mark-twain.catchup",
+              "name": "2026-10-24-mark-twain.catchup"
+            }
+          ]
+        }
+      ],
+      "auto": true,
+      "note": "приёмка пройдена: run_release --up-to verify, ok",
+      "approval": false,
+      "note_hint": "Правки, дополнения, замечания, предложения по этому шагу — агент прочтёт их перед работой.",
+      "approval_hint": "Ваш ответ на этом шаге: «✔ Одобряю» записывает согласие, «✕ Не одобряю» возвращает шаг агенту вместе с примечанием внизу.",
+      "agent_step": false
+    },
+    {
+      "id": "languages",
+      "title": "Языковые версии",
+      "subtitle": "пять липсинков и пять сборок",
+      "badge": "12",
+      "status": "done",
+      "progress": 100,
+      "log": [],
+      "content": [
+        {
+          "type": "video",
+          "label": "Русский · episode-ru.mp4",
+          "src": "../online/assets/a136dc6ef665b47bd33f.mp4",
+          "href": "../online/assets/a136dc6ef665b47bd33f.mp4"
+        },
+        {
+          "type": "video",
+          "label": "English · episode-en.mp4",
+          "src": "../online/assets/ddba13e4ad6305ca950f.mp4",
+          "href": "../online/assets/ddba13e4ad6305ca950f.mp4"
+        },
+        {
+          "type": "video",
+          "label": "Deutsch · episode-de.mp4",
+          "src": "../online/assets/f4e53f2d60cee3f40b5a.mp4",
+          "href": "../online/assets/f4e53f2d60cee3f40b5a.mp4"
+        },
+        {
+          "type": "video",
+          "label": "Français · episode-fr.mp4",
+          "src": "../online/assets/33cdb49a5b20bb6ccc7a.mp4",
+          "href": "../online/assets/33cdb49a5b20bb6ccc7a.mp4"
+        },
+        {
+          "type": "video",
+          "label": "हिन्दी · episode-hi.mp4",
+          "src": "../online/assets/438b62b391371a72a551.mp4",
+          "href": "../online/assets/438b62b391371a72a551.mp4"
+        },
+        {
+          "type": "video",
+          "label": "中文 · episode-zh-CN.mp4",
+          "src": "../online/assets/d17a9d98853fb49f3f62.mp4",
+          "href": "../online/assets/d17a9d98853fb49f3f62.mp4"
+        }
+      ],
+      "auto": true,
+      "note": "шесть версий на диске; film.json каждой совпадает с отпечатками дорожки и прохода",
+      "approval": false,
+      "set": {
+        "have": 6,
+        "total": 6,
+        "missing": []
+      },
+      "note_hint": "Правки, дополнения, замечания, предложения по этому шагу — агент прочтёт их перед работой.",
+      "approval_hint": "Ваш ответ на этом шаге: «✔ Одобряю» записывает согласие, «✕ Не одобряю» возвращает шаг агенту вместе с примечанием внизу.",
+      "agent_step": false
+    },
+    {
+      "id": "deliver",
+      "title": "Публикация",
+      "subtitle": "язык × сеть · запуск с основной панели",
+      "badge": "13",
+      "status": "ready",
+      "progress": 0,
+      "log": [
+        "01.11 02:06: публикация en — TikTok; видимость TikTok — язык en (English) — страны TikTok не выбирает; ориентир проекта: 175 стран",
+        "01.11 02:06: публикация ru — Instagram; видимость Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 9 стран: AM, AZ, BY, EE, GE, KZ, LV, MD, UA",
+        "01.11 02:06: публикация hi — Instagram; видимость Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 22 страны: IN, NP, LK, FJ, MU, TT, GY, SR, GB, US, CA, AE, QA, KW, SA, BH, OM, AU, SG, MY, ZA, NZ",
+        "01.11 02:06: публикация en — Instagram; видимость Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 52 страны: US, GB, CA, AU, NZ, IE, ZA, NG, GH, KE, UG, TZ, ZM, ZW, NA, BW, MW, LS, SZ, SL, LR, GM, SC, MU, RW, CM, BD, PK, LK, BN, PH, SG, MY, MT, GY, TT, JM, BS, BB, BZ, FJ, PG, VU, SB, WS, TO, KI, NR, TV, PW, MH, FM",
+        "01.11 02:06: публикация de — Instagram; видимость Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 8 стран: DE, AT, CH, LI, LU, BE, IT, NA",
+        "01.11 02:07: публикация ru — Instagram; видимость Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 9 стран: AM, AZ, BY, EE, GE, KZ, LV, MD, UA",
+        "01.11 02:07: публикация en — TikTok, Instagram; видимость TikTok — язык en (English) — страны TikTok не выбирает; ориентир проекта: 175 стран; Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 52 страны: US, GB, CA, AU, NZ, IE, ZA, NG, GH, KE, UG, TZ, ZM, ZW, NA, BW, MW, LS, SZ, SL, LR, GM, SC, MU, RW, CM, BD, PK, LK, BN, PH, SG, MY, MT, GY, TT, JM, BS, BB, BZ, FJ, PG, VU, SB, WS, TO, KI, NR, TV, PW, MH, FM",
+        "01.11 02:07: публикация de — Instagram; видимость Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 8 стран: DE, AT, CH, LI, LU, BE, IT, NA",
+        "01.11 02:07: публикация fr — Instagram; видимость Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 39 стран: FR, BE, CH, LU, MC, CA, HT, SN, CI, CM, TG, BJ, BF, ML, NE, TD, CF, CD, CG, GN, GQ, DJ, KM, MG, RW, BI, SC, VU, PF, NC, GP, MQ, RE, GF, YT, PM, WF, BL, MF",
+        "делать автоматически",
+        "делать автоматически",
+        "01.11 02:07: публикация ru — Instagram; видимость Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 9 стран: AM, AZ, BY, EE, GE, KZ, LV, MD, UA",
+        "01.11 02:07: публикация en — TikTok, Instagram; видимость TikTok — язык en (English) — страны TikTok не выбирает; ориентир проекта: 175 стран; Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 52 страны: US, GB, CA, AU, NZ, IE, ZA, NG, GH, KE, UG, TZ, ZM, ZW, NA, BW, MW, LS, SZ, SL, LR, GM, SC, MU, RW, CM, BD, PK, LK, BN, PH, SG, MY, MT, GY, TT, JM, BS, BB, BZ, FJ, PG, VU, SB, WS, TO, KI, NR, TV, PW, MH, FM",
+        "01.11 02:07: публикация de — Instagram; видимость Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 8 стран: DE, AT, CH, LI, LU, BE, IT, NA",
+        "01.11 02:07: публикация fr — Instagram; видимость Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 39 стран: FR, BE, CH, LU, MC, CA, HT, SN, CI, CM, TG, BJ, BF, ML, NE, TD, CF, CD, CG, GN, GQ, DJ, KM, MG, RW, BI, SC, VU, PF, NC, GP, MQ, RE, GF, YT, PM, WF, BL, MF",
+        "01.11 02:07: публикация hi — Instagram; видимость Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 22 страны: IN, NP, LK, FJ, MU, TT, GY, SR, GB, US, CA, AE, QA, KW, SA, BH, OM, AU, SG, MY, ZA, NZ",
+        "01.11 02:07: публикация zh-CN — Instagram; видимость Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 15 стран: TW, HK, MO, SG, MY, US, CA, AU, NZ, GB, ID, TH, PH, VN, JP",
+        "делать автоматически",
+        "делать автоматически",
+        "01.11 02:07: публикация ru — YouTube, Instagram; видимость YouTube — 10 стран: AM, AZ, BY, EE, GE, KZ, LV, MD, RU, UA; Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 9 стран: AM, AZ, BY, EE, GE, KZ, LV, MD, UA",
+        "01.11 02:07: публикация en — YouTube, TikTok, Instagram; видимость YouTube — 87 стран: AE, AR, AT, AU, BA, BD, BG, BH, BO, BR, CA, CL, CO, CR, CY, CZ, DE, DK, DO, EC, EG, ES, FI, GB, GH, GR, GT, HN, HR, HU, ID, IE, IL, IQ, IS, IT, JM, JO, JP, KE, KH, KR, KW, LA, LB, LI, LK, LT, LY, ME, MK, MT, MX, NG, NI, NL, NO, NZ, OM, PA, PE, PG, PH, PK, PL, PR, PT, PY, QA, RO, RS, SA, SE, SI, SK, SV, TH, TR, TZ, UG, US, UY, VE, VN, YE, ZA, ZW; TikTok — язык en (English) — страны TikTok не выбирает; ориентир проекта: 175 стран; Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 52 страны: US, GB, CA, AU, NZ, IE, ZA, NG, GH, KE, UG, TZ, ZM, ZW, NA, BW, MW, LS, SZ, SL, LR, GM, SC, MU, RW, CM, BD, PK, LK, BN, PH, SG, MY, MT, GY, TT, JM, BS, BB, BZ, FJ, PG, VU, SB, WS, TO, KI, NR, TV, PW, MH, FM",
+        "01.11 02:07: публикация de — YouTube, Instagram; видимость YouTube — 6 стран: AT, BE, CH, DE, LI, LU; Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 8 стран: DE, AT, CH, LI, LU, BE, IT, NA",
+        "01.11 02:07: публикация fr — YouTube, Instagram; видимость YouTube — 8 стран: BE, CH, DZ, FR, LU, MA, SN, TN; Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 39 стран: FR, BE, CH, LU, MC, CA, HT, SN, CI, CM, TG, BJ, BF, ML, NE, TD, CF, CD, CG, GN, GQ, DJ, KM, MG, RW, BI, SC, VU, PF, NC, GP, MQ, RE, GF, YT, PM, WF, BL, MF",
+        "01.11 02:07: публикация hi — YouTube, Instagram; видимость YouTube — 2 страны: IN, NP; Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 22 страны: IN, NP, LK, FJ, MU, TT, GY, SR, GB, US, CA, AE, QA, KW, SA, BH, OM, AU, SG, MY, ZA, NZ",
+        "01.11 02:07: публикация zh-CN — YouTube, Instagram; видимость YouTube — 4 страны: HK, MY, SG, TW; Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 15 стран: TW, HK, MO, SG, MY, US, CA, AU, NZ, GB, ID, TH, PH, VN, JP",
+        "делать автоматически",
+        "делать автоматически",
+        "01.11 02:07: публикация ru — YouTube; видимость YouTube — 10 стран: AM, AZ, BY, EE, GE, KZ, LV, MD, RU, UA",
+        "01.11 02:07: публикация en — YouTube, TikTok, Instagram; видимость YouTube — 87 стран: AE, AR, AT, AU, BA, BD, BG, BH, BO, BR, CA, CL, CO, CR, CY, CZ, DE, DK, DO, EC, EG, ES, FI, GB, GH, GR, GT, HN, HR, HU, ID, IE, IL, IQ, IS, IT, JM, JO, JP, KE, KH, KR, KW, LA, LB, LI, LK, LT, LY, ME, MK, MT, MX, NG, NI, NL, NO, NZ, OM, PA, PE, PG, PH, PK, PL, PR, PT, PY, QA, RO, RS, SA, SE, SI, SK, SV, TH, TR, TZ, UG, US, UY, VE, VN, YE, ZA, ZW; TikTok — язык en (English) — страны TikTok не выбирает; ориентир проекта: 175 стран; Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 52 страны: US, GB, CA, AU, NZ, IE, ZA, NG, GH, KE, UG, TZ, ZM, ZW, NA, BW, MW, LS, SZ, SL, LR, GM, SC, MU, RW, CM, BD, PK, LK, BN, PH, SG, MY, MT, GY, TT, JM, BS, BB, BZ, FJ, PG, VU, SB, WS, TO, KI, NR, TV, PW, MH, FM",
+        "01.11 02:07: публикация de — YouTube, Instagram; видимость YouTube — 6 стран: AT, BE, CH, DE, LI, LU; Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 8 стран: DE, AT, CH, LI, LU, BE, IT, NA",
+        "01.11 02:07: публикация fr — YouTube, Instagram; видимость YouTube — 8 стран: BE, CH, DZ, FR, LU, MA, SN, TN; Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 39 стран: FR, BE, CH, LU, MC, CA, HT, SN, CI, CM, TG, BJ, BF, ML, NE, TD, CF, CD, CG, GN, GQ, DJ, KM, MG, RW, BI, SC, VU, PF, NC, GP, MQ, RE, GF, YT, PM, WF, BL, MF",
+        "01.11 02:07: публикация de — YouTube, Instagram; видимость YouTube — 6 стран: AT, BE, CH, DE, LI, LU; Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 8 стран: DE, AT, CH, LI, LU, BE, IT, NA",
+        "01.11 02:07: публикация fr — YouTube, Instagram; видимость YouTube — 8 стран: BE, CH, DZ, FR, LU, MA, SN, TN; Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 39 стран: FR, BE, CH, LU, MC, CA, HT, SN, CI, CM, TG, BJ, BF, ML, NE, TD, CF, CD, CG, GN, GQ, DJ, KM, MG, RW, BI, SC, VU, PF, NC, GP, MQ, RE, GF, YT, PM, WF, BL, MF",
+        "01.11 02:07: публикация en — YouTube, TikTok, Instagram; видимость YouTube — 87 стран: AE, AR, AT, AU, BA, BD, BG, BH, BO, BR, CA, CL, CO, CR, CY, CZ, DE, DK, DO, EC, EG, ES, FI, GB, GH, GR, GT, HN, HR, HU, ID, IE, IL, IQ, IS, IT, JM, JO, JP, KE, KH, KR, KW, LA, LB, LI, LK, LT, LY, ME, MK, MT, MX, NG, NI, NL, NO, NZ, OM, PA, PE, PG, PH, PK, PL, PR, PT, PY, QA, RO, RS, SA, SE, SI, SK, SV, TH, TR, TZ, UG, US, UY, VE, VN, YE, ZA, ZW; TikTok — язык en (English) — страны TikTok не выбирает; ориентир проекта: 175 стран; Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 52 страны: US, GB, CA, AU, NZ, IE, ZA, NG, GH, KE, UG, TZ, ZM, ZW, NA, BW, MW, LS, SZ, SL, LR, GM, SC, MU, RW, CM, BD, PK, LK, BN, PH, SG, MY, MT, GY, TT, JM, BS, BB, BZ, FJ, PG, VU, SB, WS, TO, KI, NR, TV, PW, MH, FM",
+        "01.11 02:07: публикация de — YouTube, Instagram; видимость YouTube — 6 стран: AT, BE, CH, DE, LI, LU; Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 8 стран: DE, AT, CH, LI, LU, BE, IT, NA",
+        "01.11 02:07: публикация ru — YouTube, Instagram; видимость YouTube — 10 стран: AM, AZ, BY, EE, GE, KZ, LV, MD, RU, UA; Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 9 стран: AM, AZ, BY, EE, GE, KZ, LV, MD, UA",
+        "01.11 02:08: публикация en — YouTube; видимость YouTube — 87 стран: AE, AR, AT, AU, BA, BD, BG, BH, BO, BR, CA, CL, CO, CR, CY, CZ, DE, DK, DO, EC, EG, ES, FI, GB, GH, GR, GT, HN, HR, HU, ID, IE, IL, IQ, IS, IT, JM, JO, JP, KE, KH, KR, KW, LA, LB, LI, LK, LT, LY, ME, MK, MT, MX, NG, NI, NL, NO, NZ, OM, PA, PE, PG, PH, PK, PL, PR, PT, PY, QA, RO, RS, SA, SE, SI, SK, SV, TH, TR, TZ, UG, US, UY, VE, VN, YE, ZA, ZW",
+        "01.11 02:08: публикация de — YouTube; видимость YouTube — 6 стран: AT, BE, CH, DE, LI, LU",
+        "01.11 02:08: публикация fr — YouTube; видимость YouTube — 8 стран: BE, CH, DZ, FR, LU, MA, SN, TN",
+        "01.11 02:08: публикация hi — YouTube; видимость YouTube — 2 страны: IN, NP",
+        "01.11 02:08: публикация zh-CN — YouTube; видимость YouTube — 4 страны: HK, MY, SG, TW",
+        "01.11 02:08: публикация en — YouTube; видимость YouTube — 87 стран: AE, AR, AT, AU, BA, BD, BG, BH, BO, BR, CA, CL, CO, CR, CY, CZ, DE, DK, DO, EC, EG, ES, FI, GB, GH, GR, GT, HN, HR, HU, ID, IE, IL, IQ, IS, IT, JM, JO, JP, KE, KH, KR, KW, LA, LB, LI, LK, LT, LY, ME, MK, MT, MX, NG, NI, NL, NO, NZ, OM, PA, PE, PG, PH, PK, PL, PR, PT, PY, QA, RO, RS, SA, SE, SI, SK, SV, TH, TR, TZ, UG, US, UY, VE, VN, YE, ZA, ZW",
+        "01.11 02:08: публикация en — YouTube; видимость YouTube — 87 стран: AE, AR, AT, AU, BA, BD, BG, BH, BO, BR, CA, CL, CO, CR, CY, CZ, DE, DK, DO, EC, EG, ES, FI, GB, GH, GR, GT, HN, HR, HU, ID, IE, IL, IQ, IS, IT, JM, JO, JP, KE, KH, KR, KW, LA, LB, LI, LK, LT, LY, ME, MK, MT, MX, NG, NI, NL, NO, NZ, OM, PA, PE, PG, PH, PK, PL, PR, PT, PY, QA, RO, RS, SA, SE, SI, SK, SV, TH, TR, TZ, UG, US, UY, VE, VN, YE, ZA, ZW",
+        "01.11 02:08: публикация de — YouTube; видимость YouTube — 6 стран: AT, BE, CH, DE, LI, LU",
+        "01.11 02:08: публикация fr — YouTube; видимость YouTube — 8 стран: BE, CH, DZ, FR, LU, MA, SN, TN",
+        "01.11 02:08: публикация hi — YouTube; видимость YouTube — 2 страны: IN, NP",
+        "01.11 02:08: публикация de — YouTube; видимость YouTube — 6 стран: AT, BE, CH, DE, LI, LU",
+        "01.11 02:08: публикация fr — YouTube; видимость YouTube — 8 стран: BE, CH, DZ, FR, LU, MA, SN, TN",
+        "01.11 02:08: публикация fr — YouTube; видимость YouTube — 8 стран: BE, CH, DZ, FR, LU, MA, SN, TN",
+        "01.11 02:08: публикация hi — YouTube; видимость YouTube — 2 страны: IN, NP",
+        "01.11 02:08: публикация ru — YouTube; видимость YouTube — 10 стран: AM, AZ, BY, EE, GE, KZ, LV, MD, RU, UA",
+        "01.11 02:08: публикация en — YouTube; видимость YouTube — 87 стран: AE, AR, AT, AU, BA, BD, BG, BH, BO, BR, CA, CL, CO, CR, CY, CZ, DE, DK, DO, EC, EG, ES, FI, GB, GH, GR, GT, HN, HR, HU, ID, IE, IL, IQ, IS, IT, JM, JO, JP, KE, KH, KR, KW, LA, LB, LI, LK, LT, LY, ME, MK, MT, MX, NG, NI, NL, NO, NZ, OM, PA, PE, PG, PH, PK, PL, PR, PT, PY, QA, RO, RS, SA, SE, SI, SK, SV, TH, TR, TZ, UG, US, UY, VE, VN, YE, ZA, ZW",
+        "01.11 02:08: публикация fr — YouTube; видимость YouTube — 8 стран: BE, CH, DZ, FR, LU, MA, SN, TN",
+        "01.11 02:08: публикация hi — YouTube; видимость YouTube — 2 страны: IN, NP",
+        "01.11 02:08: публикация zh-CN — YouTube; видимость YouTube — 4 страны: HK, MY, SG, TW",
+        "01.11 02:08: публикация en — YouTube, TikTok, Instagram; видимость YouTube — 87 стран: AE, AR, AT, AU, BA, BD, BG, BH, BO, BR, CA, CL, CO, CR, CY, CZ, DE, DK, DO, EC, EG, ES, FI, GB, GH, GR, GT, HN, HR, HU, ID, IE, IL, IQ, IS, IT, JM, JO, JP, KE, KH, KR, KW, LA, LB, LI, LK, LT, LY, ME, MK, MT, MX, NG, NI, NL, NO, NZ, OM, PA, PE, PG, PH, PK, PL, PR, PT, PY, QA, RO, RS, SA, SE, SI, SK, SV, TH, TR, TZ, UG, US, UY, VE, VN, YE, ZA, ZW; TikTok — язык en (English) — страны TikTok не выбирает; ориентир проекта: 175 стран; Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 52 страны: US, GB, CA, AU, NZ, IE, ZA, NG, GH, KE, UG, TZ, ZM, ZW, NA, BW, MW, LS, SZ, SL, LR, GM, SC, MU, RW, CM, BD, PK, LK, BN, PH, SG, MY, MT, GY, TT, JM, BS, BB, BZ, FJ, PG, VU, SB, WS, TO, KI, NR, TV, PW, MH, FM",
+        "01.11 02:08: публикация de — YouTube, Instagram; видимость YouTube — 6 стран: AT, BE, CH, DE, LI, LU; Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 8 стран: DE, AT, CH, LI, LU, BE, IT, NA",
+        "01.11 02:08: публикация fr — YouTube, Instagram; видимость YouTube — 8 стран: BE, CH, DZ, FR, LU, MA, SN, TN; Instagram — Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 39 стран: FR, BE, CH, LU, MC, CA, HT, SN, CI, CM, TG, BJ, BF, ML, NE, TD, CF, CD, CG, GN, GQ, DJ, KM, MG, RW, BI, SC, VU, PF, NC, GP, MQ, RE, GF, YT, PM, WF, BL, MF",
+        "устарело: «voice» переделывается"
+      ],
+      "content": [
+        {
+          "type": "publish-grid",
+          "items": [
+            {
+              "lang": "ru",
+              "label": "Русский",
+              "file": "episode.mp4",
+              "regions": [
+                "AM",
+                "AZ",
+                "BY",
+                "EE",
+                "GE",
+                "KZ",
+                "LV",
+                "MD",
+                "RU",
+                "UA"
+              ],
+              "regions_label": "10 стран: AM, AZ, BY, EE, GE, KZ, LV, MD, RU, UA",
+              "title": "«Надеюсь, вы не вели двойную жизнь, притворяясь злым и будучи добрым всё эт…» — Оскар Уайльд #Shorts",
+              "card": {
+                "description": "Надеюсь, вы не вели двойную жизнь, притворяясь злым и будучи добрым всё это время.\n\nОскар Уайльд. Источник: «Важность быть серьезным». https://www.instagram.com/reel/DImYjFBId9P/.\n\n#ГородИзвестныхЛюдей #ОскарУайльд #Уайльд #Надеюсь #Вели #цитаты #РузаБаруз #Руза #ИИ #нейросети\n\nВидео создано с помощью искусственного интеллекта.",
+                "playlist": "Руза Баруз",
+                "audience": "не для детей",
+                "age": "младше 18",
+                "privacy": "для всех — сразу после одобрения",
+                "captions": "файла нет — публикация не начнётся",
+                "thumbnail": "последний кадр"
+              },
+              "locked": false,
+              "channels": [
+                {
+                  "key": "youtube",
+                  "name": "YouTube",
+                  "checked": false,
+                  "connected": true,
+                  "state": "pending",
+                  "state_label": "ожидает",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": "10 стран: AM, AZ, BY, EE, GE, KZ, LV, MD, RU, UA"
+                },
+                {
+                  "key": "tiktok",
+                  "name": "TikTok",
+                  "checked": false,
+                  "connected": true,
+                  "state": "not-applicable",
+                  "state_label": "эту сеть язык не ведёт",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": "язык ru (Русский) — страны TikTok не выбирает; ориентир проекта: 14 стран"
+                },
+                {
+                  "key": "instagram",
+                  "name": "Instagram",
+                  "checked": true,
+                  "connected": true,
+                  "state": "published",
+                  "state_label": "опубликовано",
+                  "url": "https://www.instagram.com/ruza.baruz/reel/DfNuZEIt7z0/",
+                  "note": "язык подписи: Русский",
+                  "at": "2026-11-02 00:44",
+                  "reach": "Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 9 стран: AM, AZ, BY, EE, GE, KZ, LV, MD, UA"
+                },
+                {
+                  "key": "rutube",
+                  "name": "RuTube",
+                  "checked": false,
+                  "connected": false,
+                  "state": "not-connected",
+                  "state_label": "не подключено",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": ""
+                },
+                {
+                  "key": "tenchat",
+                  "name": "TenChat",
+                  "checked": false,
+                  "connected": true,
+                  "state": "not-ready",
+                  "state_label": "ждёт ролик",
+                  "url": "",
+                  "note": "ролик не найден: E:\\ii\\projects\\PROJECT-Famous_People\\11-Media\\video\\ruza-multilingual-pilot\\2026-11-01-oscar-wilde\\episode-ru.mp4",
+                  "at": "2026-11-01 17:04",
+                  "reach": "Вся сеть; язык задают текст и хештеги, стран TenChat не выбирает"
+                }
+              ],
+              "checked": 1
+            },
+            {
+              "lang": "en",
+              "label": "English",
+              "file": "episode-en.mp4",
+              "regions": [
+                "AE",
+                "AR",
+                "AT",
+                "AU",
+                "BA",
+                "BD",
+                "BG",
+                "BH",
+                "BO",
+                "BR",
+                "CA",
+                "CL",
+                "CO",
+                "CR",
+                "CY",
+                "CZ",
+                "DE",
+                "DK",
+                "DO",
+                "EC",
+                "EG",
+                "ES",
+                "FI",
+                "GB",
+                "GH",
+                "GR",
+                "GT",
+                "HN",
+                "HR",
+                "HU",
+                "ID",
+                "IE",
+                "IL",
+                "IQ",
+                "IS",
+                "IT",
+                "JM",
+                "JO",
+                "JP",
+                "KE",
+                "KH",
+                "KR",
+                "KW",
+                "LA",
+                "LB",
+                "LI",
+                "LK",
+                "LT",
+                "LY",
+                "ME",
+                "MK",
+                "MT",
+                "MX",
+                "NG",
+                "NI",
+                "NL",
+                "NO",
+                "NZ",
+                "OM",
+                "PA",
+                "PE",
+                "PG",
+                "PH",
+                "PK",
+                "PL",
+                "PR",
+                "PT",
+                "PY",
+                "QA",
+                "RO",
+                "RS",
+                "SA",
+                "SE",
+                "SI",
+                "SK",
+                "SV",
+                "TH",
+                "TR",
+                "TZ",
+                "UG",
+                "US",
+                "UY",
+                "VE",
+                "VN",
+                "YE",
+                "ZA",
+                "ZW"
+              ],
+              "regions_label": "87 стран: AE, AR, AT, AU, BA, BD, BG, BH, BO, BR, CA, CL, CO, CR, CY, CZ, DE, DK, DO, EC, EG, ES, FI, GB, GH, GR, GT, HN, HR, HU, ID, IE, IL, IQ, IS, IT, JM, JO, JP, KE, KH, KR, KW, LA, LB, LI, LK, LT, LY, ME, MK, MT, MX, NG, NI, NL, NO, NZ, OM, PA, PE, PG, PH, PK, PL, PR, PT, PY, QA, RO, RS, SA, SE, SI, SK, SV, TH, TR, TZ, UG, US, UY, VE, VN, YE, ZA, ZW",
+              "title": "“I hope you haven't been leading a double life, pretending to be wicked and…” — Oscar Wilde #Shorts",
+              "card": {
+                "description": "I hope you haven't been leading a double life, pretending to be wicked and being really good all the time.\n\nOscar Wilde. Source: “The Importance of Being Earnest”. https://www.instagram.com/reel/DImYjFBId9P/.\n\n#ГородИзвестныхЛюдей #OscarWilde #Wilde #Hope #Haven #quotes #RuzaBaruz #AI #artificialintelligence #quotesoftheday\n\nThis video was created with artificial intelligence.",
+                "playlist": "Руза Баруз",
+                "audience": "не для детей",
+                "age": "младше 18",
+                "privacy": "для всех — откроется 23.12.2026 в 00:01 по Москве",
+                "captions": "файла нет — публикация не начнётся",
+                "thumbnail": "последний кадр"
+              },
+              "locked": false,
+              "channels": [
+                {
+                  "key": "youtube",
+                  "name": "YouTube",
+                  "checked": false,
+                  "connected": true,
+                  "state": "pending",
+                  "state_label": "ожидает",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": "87 стран: AE, AR, AT, AU, BA, BD, BG, BH, BO, BR, CA, CL, CO, CR, CY, CZ, DE, DK, DO, EC, EG, ES, FI, GB, GH, GR, GT, HN, HR, HU, ID, IE, IL, IQ, IS, IT, JM, JO, JP, KE, KH, KR, KW, LA, LB, LI, LK, LT, LY, ME, MK, MT, MX, NG, NI, NL, NO, NZ, OM, PA, PE, PG, PH, PK, PL, PR, PT, PY, QA, RO, RS, SA, SE, SI, SK, SV, TH, TR, TZ, UG, US, UY, VE, VN, YE, ZA, ZW"
+                },
+                {
+                  "key": "tiktok",
+                  "name": "TikTok",
+                  "checked": true,
+                  "connected": true,
+                  "state": "published",
+                  "state_label": "опубликовано",
+                  "url": "https://www.tiktok.com/tiktokstudio/content",
+                  "note": "вышел по расписанию 04.11.2026 в 00:05 — открыла платформа; состояние подтверждено расписанием",
+                  "at": "2026-11-04 00:05",
+                  "reach": "язык en (English) — страны TikTok не выбирает; ориентир проекта: 175 стран"
+                },
+                {
+                  "key": "instagram",
+                  "name": "Instagram",
+                  "checked": true,
+                  "connected": true,
+                  "state": "published",
+                  "state_label": "опубликовано",
+                  "url": "https://www.instagram.com/ruza.baruz/reel/DfNvUXAtyqv/",
+                  "note": "язык подписи: English",
+                  "at": "2026-11-02 00:52",
+                  "reach": "Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 52 страны: US, GB, CA, AU, NZ, IE, ZA, NG, GH, KE, UG, TZ, ZM, ZW, NA, BW, MW, LS, SZ, SL, LR, GM, SC, MU, RW, CM, BD, PK, LK, BN, PH, SG, MY, MT, GY, TT, JM, BS, BB, BZ, FJ, PG, VU, SB, WS, TO, KI, NR, TV, PW, MH, FM"
+                },
+                {
+                  "key": "rutube",
+                  "name": "RuTube",
+                  "checked": false,
+                  "connected": false,
+                  "state": "not-connected",
+                  "state_label": "не подключено",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": ""
+                },
+                {
+                  "key": "tenchat",
+                  "name": "TenChat",
+                  "checked": false,
+                  "connected": true,
+                  "state": "not-applicable",
+                  "state_label": "эту сеть язык не ведёт",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": "TenChat ведётся только по-русски"
+                }
+              ],
+              "checked": 2
+            },
+            {
+              "lang": "de",
+              "label": "Deutsch",
+              "file": "episode-de.mp4",
+              "regions": [
+                "AT",
+                "BE",
+                "CH",
+                "DE",
+                "LI",
+                "LU"
+              ],
+              "regions_label": "6 стран: AT, BE, CH, DE, LI, LU",
+              "title": "„Ich hoffe, Sie haben kein Doppelleben geführt, indem Sie böse getan haben u…“ — Oscar Wilde #Shorts",
+              "card": {
+                "description": "Ich hoffe, Sie haben kein Doppelleben geführt, indem Sie böse getan haben und die ganze Zeit wirklich gut waren.\n\nOscar Wilde. Quelle: „Die Wichtigkeit, ernst zu sein“. https://www.instagram.com/reel/DImYjFBId9P/.\n\n#ГородИзвестныхЛюдей #OscarWilde #Wilde #Hoffe #Doppelleben #Zitate #RuzaBaruz #KI #künstlicheintelligenz #ZitateDesTages\n\nDieses Video wurde mit künstlicher Intelligenz erstellt.",
+                "playlist": "Руза Баруз",
+                "audience": "не для детей",
+                "age": "младше 18",
+                "privacy": "для всех — откроется 23.12.2026 в 00:01 по Москве",
+                "captions": "файла нет — публикация не начнётся",
+                "thumbnail": "последний кадр"
+              },
+              "locked": false,
+              "channels": [
+                {
+                  "key": "youtube",
+                  "name": "YouTube",
+                  "checked": false,
+                  "connected": true,
+                  "state": "pending",
+                  "state_label": "ожидает",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": "6 стран: AT, BE, CH, DE, LI, LU"
+                },
+                {
+                  "key": "tiktok",
+                  "name": "TikTok",
+                  "checked": false,
+                  "connected": true,
+                  "state": "not-applicable",
+                  "state_label": "эту сеть язык не ведёт",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": "язык de (Deutsch) — страны TikTok не выбирает; ориентир проекта: 6 стран"
+                },
+                {
+                  "key": "instagram",
+                  "name": "Instagram",
+                  "checked": true,
+                  "connected": true,
+                  "state": "published",
+                  "state_label": "опубликовано",
+                  "url": "https://www.instagram.com/ruza.baruz/reel/DfNvhtDNNMu/",
+                  "note": "язык подписи: Deutsch",
+                  "at": "2026-11-02 00:54",
+                  "reach": "Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 8 стран: DE, AT, CH, LI, LU, BE, IT, NA"
+                },
+                {
+                  "key": "rutube",
+                  "name": "RuTube",
+                  "checked": false,
+                  "connected": false,
+                  "state": "not-connected",
+                  "state_label": "не подключено",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": ""
+                },
+                {
+                  "key": "tenchat",
+                  "name": "TenChat",
+                  "checked": false,
+                  "connected": true,
+                  "state": "not-applicable",
+                  "state_label": "эту сеть язык не ведёт",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": "TenChat ведётся только по-русски"
+                }
+              ],
+              "checked": 1
+            },
+            {
+              "lang": "fr",
+              "label": "Français",
+              "file": "episode-fr.mp4",
+              "regions": [
+                "BE",
+                "CH",
+                "DZ",
+                "FR",
+                "LU",
+                "MA",
+                "SN",
+                "TN"
+              ],
+              "regions_label": "8 стран: BE, CH, DZ, FR, LU, MA, SN, TN",
+              "title": "«J'espère que vous n'avez pas mené une double vie, prétendant être méchant t…» — Oscar Wilde #Shorts",
+              "card": {
+                "description": "J'espère que vous n'avez pas mené une double vie, prétendant être méchant tout en étant vraiment bon tout le temps.\n\nOscar Wilde. Source: «L'Importance d'être constant». https://www.instagram.com/reel/DImYjFBId9P/.\n\n#ГородИзвестныхЛюдей #OscarWilde #Wilde #Espère #Mené #citations #RuzaBaruz #IA #intelligenceartificielle #citationdujour\n\nCette vidéo a été créée avec l’intelligence artificielle.",
+                "playlist": "Руза Баруз",
+                "audience": "не для детей",
+                "age": "младше 18",
+                "privacy": "для всех — откроется 23.12.2026 в 00:01 по Москве",
+                "captions": "файла нет — публикация не начнётся",
+                "thumbnail": "последний кадр"
+              },
+              "locked": false,
+              "channels": [
+                {
+                  "key": "youtube",
+                  "name": "YouTube",
+                  "checked": false,
+                  "connected": true,
+                  "state": "pending",
+                  "state_label": "ожидает",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": "8 стран: BE, CH, DZ, FR, LU, MA, SN, TN"
+                },
+                {
+                  "key": "tiktok",
+                  "name": "TikTok",
+                  "checked": false,
+                  "connected": true,
+                  "state": "not-applicable",
+                  "state_label": "эту сеть язык не ведёт",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": "язык fr (Français) — страны TikTok не выбирает; ориентир проекта: 43 стран"
+                },
+                {
+                  "key": "instagram",
+                  "name": "Instagram",
+                  "checked": true,
+                  "connected": true,
+                  "state": "published",
+                  "state_label": "опубликовано",
+                  "url": "https://www.instagram.com/ruza.baruz/reel/DfNvtoENKz8/",
+                  "note": "язык подписи: Français",
+                  "at": "2026-11-02 00:55",
+                  "reach": "Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 39 стран: FR, BE, CH, LU, MC, CA, HT, SN, CI, CM, TG, BJ, BF, ML, NE, TD, CF, CD, CG, GN, GQ, DJ, KM, MG, RW, BI, SC, VU, PF, NC, GP, MQ, RE, GF, YT, PM, WF, BL, MF"
+                },
+                {
+                  "key": "rutube",
+                  "name": "RuTube",
+                  "checked": false,
+                  "connected": false,
+                  "state": "not-connected",
+                  "state_label": "не подключено",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": ""
+                },
+                {
+                  "key": "tenchat",
+                  "name": "TenChat",
+                  "checked": false,
+                  "connected": true,
+                  "state": "not-applicable",
+                  "state_label": "эту сеть язык не ведёт",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": "TenChat ведётся только по-русски"
+                }
+              ],
+              "checked": 1
+            },
+            {
+              "lang": "hi",
+              "label": "हिन्दी",
+              "file": "episode-hi.mp4",
+              "regions": [
+                "IN",
+                "NP"
+              ],
+              "regions_label": "2 страны: IN, NP",
+              "title": "“मुझे आशा है कि आप एक डबल जीवन नहीं जी रहे थे, बुरे होने का नाटक करते हुए औ…” — ऑस्कर वाइल्ड #Shorts",
+              "card": {
+                "description": "मुझे आशा है कि आप एक डबल जीवन नहीं जी रहे थे, बुरे होने का नाटक करते हुए और इस पूरे समय वास्तव में अच्छे रहे।\n\nऑस्कर वाइल्ड. स्रोत: “गंभीर होने का महत्व”. https://www.instagram.com/reel/DImYjFBId9P/.\n\n#ГородИзвестныхЛюдей #ऑस्करवाइल्ड #वाइल्ड #मुझे #आशा #उद्धरण #RuzaBaruz #रूज़ाबारूज़ #एआई #कृत्रिमबुद्धिमत्ता\n\nयह वीडियो कृत्रिम बुद्धिमत्ता की सहायता से बनाया गया है।",
+                "playlist": "Руза Баруз",
+                "audience": "не для детей",
+                "age": "младше 18",
+                "privacy": "для всех — откроется 23.12.2026 в 00:01 по Москве",
+                "captions": "файла нет — публикация не начнётся",
+                "thumbnail": "последний кадр"
+              },
+              "locked": false,
+              "channels": [
+                {
+                  "key": "youtube",
+                  "name": "YouTube",
+                  "checked": false,
+                  "connected": true,
+                  "state": "pending",
+                  "state_label": "ожидает",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": "2 страны: IN, NP"
+                },
+                {
+                  "key": "tiktok",
+                  "name": "TikTok",
+                  "checked": false,
+                  "connected": true,
+                  "state": "not-applicable",
+                  "state_label": "эту сеть язык не ведёт",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": "язык hi (हिन्दी) — страны TikTok не выбирает; ориентир проекта: 3 стран"
+                },
+                {
+                  "key": "instagram",
+                  "name": "Instagram",
+                  "checked": true,
+                  "connected": true,
+                  "state": "published",
+                  "state_label": "опубликовано",
+                  "url": "https://www.instagram.com/ruza.baruz/reel/DfNv5lFtqwg/",
+                  "note": "язык подписи: हिन्दी",
+                  "at": "2026-11-02 00:57",
+                  "reach": "Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 22 страны: IN, NP, LK, FJ, MU, TT, GY, SR, GB, US, CA, AE, QA, KW, SA, BH, OM, AU, SG, MY, ZA, NZ"
+                },
+                {
+                  "key": "rutube",
+                  "name": "RuTube",
+                  "checked": false,
+                  "connected": false,
+                  "state": "not-connected",
+                  "state_label": "не подключено",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": ""
+                },
+                {
+                  "key": "tenchat",
+                  "name": "TenChat",
+                  "checked": false,
+                  "connected": true,
+                  "state": "not-applicable",
+                  "state_label": "эту сеть язык не ведёт",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": "TenChat ведётся только по-русски"
+                }
+              ],
+              "checked": 1
+            },
+            {
+              "lang": "zh-CN",
+              "label": "中文",
+              "file": "episode-zh-CN.mp4",
+              "regions": [
+                "HK",
+                "MY",
+                "SG",
+                "TW"
+              ],
+              "regions_label": "4 страны: HK, MY, SG, TW",
+              "title": "“我希望你没有过双重生活，假装邪恶而实际上一直是善良的。” — 奥斯卡·王尔德 #Shorts",
+              "card": {
+                "description": "我希望你没有过双重生活，假装邪恶而实际上一直是善良的。\n\n奥斯卡·王尔德. 来源: “认真的重要性”. https://www.instagram.com/reel/DImYjFBId9P/.\n\n#ГородИзвестныхЛюдей #奥斯卡王尔德 #名言 #RuzaBaruz #鲁扎巴鲁兹 #人工智能 #AI #每日金句 #励志\n\n本视频由人工智能生成。",
+                "playlist": "Руза Баруз",
+                "audience": "не для детей",
+                "age": "младше 18",
+                "privacy": "для всех — откроется 23.12.2026 в 00:01 по Москве",
+                "captions": "файла нет — публикация не начнётся",
+                "thumbnail": "последний кадр"
+              },
+              "locked": false,
+              "channels": [
+                {
+                  "key": "youtube",
+                  "name": "YouTube",
+                  "checked": false,
+                  "connected": true,
+                  "state": "pending",
+                  "state_label": "ожидает",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": "4 страны: HK, MY, SG, TW"
+                },
+                {
+                  "key": "tiktok",
+                  "name": "TikTok",
+                  "checked": false,
+                  "connected": true,
+                  "state": "not-applicable",
+                  "state_label": "эту сеть язык не ведёт",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": "язык zh-Hans (简体中文) — страны TikTok не выбирает; ориентир проекта: 6 стран"
+                },
+                {
+                  "key": "instagram",
+                  "name": "Instagram",
+                  "checked": true,
+                  "connected": true,
+                  "state": "published",
+                  "state_label": "опубликовано",
+                  "url": "https://www.instagram.com/ruza.baruz/reel/DfNwHAeN-Mn/",
+                  "note": "язык подписи: 中文",
+                  "at": "2026-11-02 00:59",
+                  "reach": "Instagram: показ по странам не настраивается — язык задают речь, подпись и хештеги; ориентир проекта — 15 стран: TW, HK, MO, SG, MY, US, CA, AU, NZ, GB, ID, TH, PH, VN, JP"
+                },
+                {
+                  "key": "rutube",
+                  "name": "RuTube",
+                  "checked": false,
+                  "connected": false,
+                  "state": "not-connected",
+                  "state_label": "не подключено",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": ""
+                },
+                {
+                  "key": "tenchat",
+                  "name": "TenChat",
+                  "checked": false,
+                  "connected": true,
+                  "state": "not-applicable",
+                  "state_label": "эту сеть язык не ведёт",
+                  "url": "",
+                  "note": "",
+                  "at": "",
+                  "reach": "TenChat ведётся только по-русски"
+                }
+              ],
+              "checked": 1
+            }
+          ],
+          "hint": "Один язык — одна публикация. Отметьте сети под нужным языком и нажмите «Опубликовать»: остальные языки и сети это не затронет, поэтому выпуск можно раскладывать по дням. YouTube получает язык ролика и список стран, где этот язык звучит, и открывает ролик сам в 00:00. TikTok стран не выбирает: ему уходит язык ролика, подпись и хештеги на этом языке, а пакет для Студии собирается в outbox — если браузерный профиль не подключён, ролик ждёт нажатия «Опубликовать» у вас. Кнопка запускает публикацию по отмеченным сетям; с публичной копии команда уходит на основную панель и исполняется здесь."
+        }
+      ],
+      "auto": true,
+      "note": "",
+      "approval": false,
+      "note_hint": "Правки, дополнения, замечания, предложения по этому шагу — агент прочтёт их перед работой.",
+      "approval_hint": "«✔ Одобряю» здесь означает согласие с набором языков и сетей; саму отправку открывает стоп-линия 3.",
+      "agent_step": false
+    }
+  ],
+  "stop_lines": [
+    {
+      "n": 1,
+      "after": "speech",
+      "title": "Стоп-линия 1 · опорные картинки",
+      "text": "Три изменённые опорные картинки — 03 портал открывается, 04 портал раскрыт, 05 говорит — с новой эпохой. Пока владелец не сказал «да», этап 9 не начинается. Отклонённая картинка правится здесь же, в этапах 4–8, а не в готовом видео.",
+      "released_at": "2026-11-01 02:08",
+      "answer": "yes",
+      "note": "",
+      "transcript": "",
+      "answered_at": "2026-11-01 02:08",
+      "notified_at": ""
+    },
+    {
+      "n": 2,
+      "after": "verify",
+      "title": "Стоп-линия 2 · русский ролик",
+      "text": "Русский ролик целиком: генерация, липсинк, титры, фон, стартовая и финальная карты, episode-ru.mp4. Пока владелец не сказал «да», пять языковых версий не формируются. Правка возвращается в этапы 9–11.",
+      "released_at": "2026-11-01 02:08",
+      "answer": "yes",
+      "note": "",
+      "transcript": "",
+      "answered_at": "2026-11-01 02:08",
+      "notified_at": ""
+    },
+    {
+      "n": 3,
+      "after": "languages",
+      "title": "Стоп-линия 3 · все языковые версии",
+      "text": "Шесть роликов — ru и пять языковых версий — одним списком, каждый открывается и просматривается. Пока владелец не сказал «да», публикация не открывается. Правка возвращается в этап 12.",
+      "released_at": "2026-11-01 02:08",
+      "answer": "yes",
+      "note": "",
+      "transcript": "",
+      "answered_at": "2026-11-01 02:08",
+      "notified_at": ""
+    }
+  ],
+  "process": {
+    "title": "Утверждённый процесс · эталон — образец, а не материал",
+    "source": "docs/ruza-production-stages.md",
+    "lead": "Ролик Колумба дан как образец качества, а не источник кадров. Ни один его кадр не режется, не матируется и не попадает в наш ролик: работа идёт переделкой опорных картинок и новой генерацией из них. Сначала аудио и сценарий, потом картинки, только потом видео.",
+    "frames": [
+      {
+        "n": "01",
+        "name": "Мир, без персонажа",
+        "changes": "весь фон — под эпоху автора",
+        "keeps": "— (персонажа нет)",
+        "measure": "9:16"
+      },
+      {
+        "n": "02",
+        "name": "Персонаж, без мира",
+        "changes": "только одежда Рузы",
+        "keeps": "серый бесшовный фон, мягкая тень, девочка ~7 лет, белый лонгслив, синие джинсы, белые кроссовки, фронтально",
+        "measure": "глаза 21 % высоты · низ джинсов 82 % · между зрачками 95 px"
+      },
+      {
+        "n": "03",
+        "name": "Портал открывается",
+        "changes": "правая часть внутри дуги — новая эпоха",
+        "keeps": "слева пергаментная карта, золотая дуга, Руза в шаге на камеру",
+        "measure": "между зрачками 72 px"
+      },
+      {
+        "n": "04",
+        "name": "Она пришла",
+        "changes": "весь кадр — новая эпоха",
+        "keeps": "дуга позади у левого края, шаг на камеру, тень вправо, контровой свет",
+        "measure": "между зрачками 82 px · низ джинсов 90 %"
+      },
+      {
+        "n": "05",
+        "name": "Говорит",
+        "changes": "фон той же эпохи, резкий — размытия нет",
+        "keeps": "поясной план, руки сложены, мягкая улыбка, солнце справа",
+        "measure": "между зрачками 121 px"
+      }
+    ],
+    "generation": [
+      "01 мир — генерация фона 9:16, персонажа нет",
+      "02 персонаж — канон, не генерируется заново, меняется только одежда",
+      "03 портал открывается = плашка 03 + фон 01",
+      "04 пришла = плашка 04 + фон 01",
+      "05 говорит = канон 02 + фон 01 без размытия"
+    ],
+    "assembly": "Ролик — один непрерывный проход из пяти опорных кадров: начинается с полного роста Рузы (кадр 02), через открывшийся портал (03) и приход в эпоху (04) доходит до подхода к камере (05). Липсинк ставится сразу на этот проход, с его первого кадра. Кусков, стыков и наложения крупного плана поверх подхода не существует (владелец, 24.10.2026).",
+    "rules": [
+      "Один блок — один артефакт. Артефакт показывается владельцу.",
+      "Замечание исправляется в своём блоке, а не в готовом видео.",
+      "Готово только то, что проверено живым кадром или замером в этом же ходе.",
+      "Эталон нужен на этапах 4–8 как образец для сверки; ни один его кадр не становится частью нашего ролика.",
+      "Белые плашки этапа 4 — шаблон, а не кадр ролика. В ролик идут только новые опорные картинки этапов 6–8.",
+      "Видео генерируется только из принятых новых опорных картинок. Переделка эталона, вырезание его кадров и композитинг поверх готового видео запрещены.",
+      "Порядок первых трёх блоков фиксирован: цитата на пяти языках → русский мастер и пять дорожек → сценарий. Раскадровка под несуществующую дорожку не пишется.",
+      "Правило ступеней: ни один шаг не начинается, пока не снята предыдущая стоп-линия. «Да» даёт только владелец; молчание, таймаут и автоматический режим стоп-линию не снимают.",
+      "Панель — единственное место, где виден ход работ. Слово «готово» в чате не заменяет артефакт в панели; ссылка на панель уходит в бот агента.",
+      "Отклонение на стоп-линии возвращает работу в свой этап: картинка — в этапы 4–8, русский ролик — в этапы 9–11, языковые версии — в этап 12."
+    ]
+  },
+  "report": {
+    "title": "Финишный отчёт по выпуску",
+    "episode": "2026-11-01-oscar-wilde",
+    "lead": "Итог по каждому ролику и каждой сети: что вышло, когда и где открывается. Пустая строка состояния здесь значила бы неизвестность, поэтому у каждой ячейки есть ответ.",
+    "tiles": [
+      {
+        "value": "6",
+        "label": "роликов в выпуске",
+        "note": "ru · en · de · fr · hi · zh-CN",
+        "cls": ""
+      },
+      {
+        "value": "7 / 14",
+        "label": "публикаций",
+        "note": "в подключённых сетях",
+        "cls": "wait"
+      },
+      {
+        "value": "0 / 6",
+        "label": "YouTube",
+        "note": "не всё",
+        "cls": "wait"
+      },
+      {
+        "value": "1 / 1",
+        "label": "TikTok",
+        "note": "ведёт только English",
+        "cls": "ok"
+      },
+      {
+        "value": "6 / 6",
+        "label": "Instagram",
+        "note": "опубликовано",
+        "cls": "ok"
+      },
+      {
+        "value": "—",
+        "label": "RuTube",
+        "note": "адаптер не подключён",
+        "cls": "off"
+      },
+      {
+        "value": "0 / 1",
+        "label": "TenChat",
+        "note": "ведёт только Русский",
+        "cls": "wait"
+      }
+    ],
+    "videos": [
+      {
+        "lang": "ru",
+        "label": "Русский",
+        "file": "episode.mp4",
+        "title": "«Надеюсь, вы не вели двойную жизнь, притворяясь злым и будучи добрым всё эт…» — Оскар Уайльд #Shorts",
+        "quote": "Надеюсь, вы не вели двойную жизнь, притворяясь злым и будучи добрым всё это время.",
+        "meta": "12.5 с · 12,1 МБ · файл episode.mp4",
+        "verdict": "частично · 1 из 3; ждёт: YouTube, TenChat",
+        "verdict_cls": "part",
+        "channels": [
+          {
+            "key": "youtube",
+            "name": "YouTube",
+            "connected": true,
+            "state": "pending",
+            "state_label": "ожидает",
+            "cls": "wait",
+            "at": "",
+            "url": "",
+            "extra": "файл субтитров есть",
+            "reason": ""
+          },
+          {
+            "key": "tiktok",
+            "name": "TikTok",
+            "connected": true,
+            "state": "not-applicable",
+            "state_label": "эту сеть язык не ведёт",
+            "cls": "off",
+            "at": "",
+            "url": "",
+            "extra": "",
+            "reason": ""
+          },
+          {
+            "key": "instagram",
+            "name": "Instagram",
+            "connected": true,
+            "state": "published",
+            "state_label": "опубликовано",
+            "cls": "ok",
+            "at": "02.11 00:44",
+            "url": "https://www.instagram.com/ruza.baruz/reel/DfNuZEIt7z0/",
+            "extra": "",
+            "reason": ""
+          },
+          {
+            "key": "rutube",
+            "name": "RuTube",
+            "connected": false,
+            "state": "not-connected",
+            "state_label": "не подключено",
+            "cls": "off",
+            "at": "",
+            "url": "",
+            "extra": "",
+            "reason": ""
+          },
+          {
+            "key": "tenchat",
+            "name": "TenChat",
+            "connected": true,
+            "state": "not-ready",
+            "state_label": "ждёт ролик",
+            "cls": "wait",
+            "at": "01.11 17:04",
+            "url": "",
+            "extra": "",
+            "reason": ""
+          }
+        ]
+      },
+      {
+        "lang": "en",
+        "label": "English",
+        "file": "episode-en.mp4",
+        "title": "“I hope you haven't been leading a double life, pretending to be wicked and…” — Oscar Wilde #Shorts",
+        "quote": "I hope you haven't been leading a double life, pretending to be wicked and being really good all the time.",
+        "meta": "12.5 с · 12,1 МБ · файл episode-en.mp4",
+        "verdict": "частично · 2 из 3; ждёт: YouTube",
+        "verdict_cls": "part",
+        "channels": [
+          {
+            "key": "youtube",
+            "name": "YouTube",
+            "connected": true,
+            "state": "pending",
+            "state_label": "ожидает",
+            "cls": "wait",
+            "at": "",
+            "url": "",
+            "extra": "файл субтитров есть",
+            "reason": ""
+          },
+          {
+            "key": "tiktok",
+            "name": "TikTok",
+            "connected": true,
+            "state": "published",
+            "state_label": "опубликовано",
+            "cls": "ok",
+            "at": "04.11 00:05",
+            "url": "https://www.tiktok.com/tiktokstudio/content",
+            "extra": "",
+            "reason": ""
+          },
+          {
+            "key": "instagram",
+            "name": "Instagram",
+            "connected": true,
+            "state": "published",
+            "state_label": "опубликовано",
+            "cls": "ok",
+            "at": "02.11 00:52",
+            "url": "https://www.instagram.com/ruza.baruz/reel/DfNvUXAtyqv/",
+            "extra": "",
+            "reason": ""
+          },
+          {
+            "key": "rutube",
+            "name": "RuTube",
+            "connected": false,
+            "state": "not-connected",
+            "state_label": "не подключено",
+            "cls": "off",
+            "at": "",
+            "url": "",
+            "extra": "",
+            "reason": ""
+          },
+          {
+            "key": "tenchat",
+            "name": "TenChat",
+            "connected": true,
+            "state": "not-applicable",
+            "state_label": "эту сеть язык не ведёт",
+            "cls": "off",
+            "at": "",
+            "url": "",
+            "extra": "",
+            "reason": ""
+          }
+        ]
+      },
+      {
+        "lang": "de",
+        "label": "Deutsch",
+        "file": "episode-de.mp4",
+        "title": "„Ich hoffe, Sie haben kein Doppelleben geführt, indem Sie böse getan haben u…“ — Oscar Wilde #Shorts",
+        "quote": "Ich hoffe, Sie haben kein Doppelleben geführt, indem Sie böse getan haben und die ganze Zeit wirklich gut waren.",
+        "meta": "13.2 с · 12,9 МБ · файл episode-de.mp4",
+        "verdict": "частично · 1 из 2; ждёт: YouTube",
+        "verdict_cls": "part",
+        "channels": [
+          {
+            "key": "youtube",
+            "name": "YouTube",
+            "connected": true,
+            "state": "pending",
+            "state_label": "ожидает",
+            "cls": "wait",
+            "at": "",
+            "url": "",
+            "extra": "файл субтитров есть",
+            "reason": ""
+          },
+          {
+            "key": "tiktok",
+            "name": "TikTok",
+            "connected": true,
+            "state": "not-applicable",
+            "state_label": "эту сеть язык не ведёт",
+            "cls": "off",
+            "at": "",
+            "url": "",
+            "extra": "",
+            "reason": ""
+          },
+          {
+            "key": "instagram",
+            "name": "Instagram",
+            "connected": true,
+            "state": "published",
+            "state_label": "опубликовано",
+            "cls": "ok",
+            "at": "02.11 00:54",
+            "url": "https://www.instagram.com/ruza.baruz/reel/DfNvhtDNNMu/",
+            "extra": "",
+            "reason": ""
+          },
+          {
+            "key": "rutube",
+            "name": "RuTube",
+            "connected": false,
+            "state": "not-connected",
+            "state_label": "не подключено",
+            "cls": "off",
+            "at": "",
+            "url": "",
+            "extra": "",
+            "reason": ""
+          },
+          {
+            "key": "tenchat",
+            "name": "TenChat",
+            "connected": true,
+            "state": "not-applicable",
+            "state_label": "эту сеть язык не ведёт",
+            "cls": "off",
+            "at": "",
+            "url": "",
+            "extra": "",
+            "reason": ""
+          }
+        ]
+      },
+      {
+        "lang": "fr",
+        "label": "Français",
+        "file": "episode-fr.mp4",
+        "title": "«J'espère que vous n'avez pas mené une double vie, prétendant être méchant t…» — Oscar Wilde #Shorts",
+        "quote": "J'espère que vous n'avez pas mené une double vie, prétendant être méchant tout en étant vraiment bon tout le temps.",
+        "meta": "14.7 с · 14,4 МБ · файл episode-fr.mp4",
+        "verdict": "частично · 1 из 2; ждёт: YouTube",
+        "verdict_cls": "part",
+        "channels": [
+          {
+            "key": "youtube",
+            "name": "YouTube",
+            "connected": true,
+            "state": "pending",
+            "state_label": "ожидает",
+            "cls": "wait",
+            "at": "",
+            "url": "",
+            "extra": "файл субтитров есть",
+            "reason": ""
+          },
+          {
+            "key": "tiktok",
+            "name": "TikTok",
+            "connected": true,
+            "state": "not-applicable",
+            "state_label": "эту сеть язык не ведёт",
+            "cls": "off",
+            "at": "",
+            "url": "",
+            "extra": "",
+            "reason": ""
+          },
+          {
+            "key": "instagram",
+            "name": "Instagram",
+            "connected": true,
+            "state": "published",
+            "state_label": "опубликовано",
+            "cls": "ok",
+            "at": "02.11 00:55",
+            "url": "https://www.instagram.com/ruza.baruz/reel/DfNvtoENKz8/",
+            "extra": "",
+            "reason": ""
+          },
+          {
+            "key": "rutube",
+            "name": "RuTube",
+            "connected": false,
+            "state": "not-connected",
+            "state_label": "не подключено",
+            "cls": "off",
+            "at": "",
+            "url": "",
+            "extra": "",
+            "reason": ""
+          },
+          {
+            "key": "tenchat",
+            "name": "TenChat",
+            "connected": true,
+            "state": "not-applicable",
+            "state_label": "эту сеть язык не ведёт",
+            "cls": "off",
+            "at": "",
+            "url": "",
+            "extra": "",
+            "reason": ""
+          }
+        ]
+      },
+      {
+        "lang": "hi",
+        "label": "हिन्दी",
+        "file": "episode-hi.mp4",
+        "title": "“मुझे आशा है कि आप एक डबल जीवन नहीं जी रहे थे, बुरे होने का नाटक करते हुए औ…” — ऑस्कर वाइल्ड #Shorts",
+        "quote": "मुझे आशा है कि आप एक डबल जीवन नहीं जी रहे थे, बुरे होने का नाटक करते हुए और इस पूरे समय वास्तव में अच्छे रहे।",
+        "meta": "16.6 с · 16,2 МБ · файл episode-hi.mp4",
+        "verdict": "частично · 1 из 2; ждёт: YouTube",
+        "verdict_cls": "part",
+        "channels": [
+          {
+            "key": "youtube",
+            "name": "YouTube",
+            "connected": true,
+            "state": "pending",
+            "state_label": "ожидает",
+            "cls": "wait",
+            "at": "",
+            "url": "",
+            "extra": "файл субтитров есть",
+            "reason": ""
+          },
+          {
+            "key": "tiktok",
+            "name": "TikTok",
+            "connected": true,
+            "state": "not-applicable",
+            "state_label": "эту сеть язык не ведёт",
+            "cls": "off",
+            "at": "",
+            "url": "",
+            "extra": "",
+            "reason": ""
+          },
+          {
+            "key": "instagram",
+            "name": "Instagram",
+            "connected": true,
+            "state": "published",
+            "state_label": "опубликовано",
+            "cls": "ok",
+            "at": "02.11 00:57",
+            "url": "https://www.instagram.com/ruza.baruz/reel/DfNv5lFtqwg/",
+            "extra": "",
+            "reason": ""
+          },
+          {
+            "key": "rutube",
+            "name": "RuTube",
+            "connected": false,
+            "state": "not-connected",
+            "state_label": "не подключено",
+            "cls": "off",
+            "at": "",
+            "url": "",
+            "extra": "",
+            "reason": ""
+          },
+          {
+            "key": "tenchat",
+            "name": "TenChat",
+            "connected": true,
+            "state": "not-applicable",
+            "state_label": "эту сеть язык не ведёт",
+            "cls": "off",
+            "at": "",
+            "url": "",
+            "extra": "",
+            "reason": ""
+          }
+        ]
+      },
+      {
+        "lang": "zh-CN",
+        "label": "中文",
+        "file": "episode-zh-CN.mp4",
+        "title": "“我希望你没有过双重生活，假装邪恶而实际上一直是善良的。” — 奥斯卡·王尔德 #Shorts",
+        "quote": "我希望你没有过双重生活，假装邪恶而实际上一直是善良的。",
+        "meta": "12.9 с · 12,4 МБ · файл episode-zh-CN.mp4",
+        "verdict": "частично · 1 из 2; ждёт: YouTube",
+        "verdict_cls": "part",
+        "channels": [
+          {
+            "key": "youtube",
+            "name": "YouTube",
+            "connected": true,
+            "state": "pending",
+            "state_label": "ожидает",
+            "cls": "wait",
+            "at": "",
+            "url": "",
+            "extra": "файл субтитров есть",
+            "reason": ""
+          },
+          {
+            "key": "tiktok",
+            "name": "TikTok",
+            "connected": true,
+            "state": "not-applicable",
+            "state_label": "эту сеть язык не ведёт",
+            "cls": "off",
+            "at": "",
+            "url": "",
+            "extra": "",
+            "reason": ""
+          },
+          {
+            "key": "instagram",
+            "name": "Instagram",
+            "connected": true,
+            "state": "published",
+            "state_label": "опубликовано",
+            "cls": "ok",
+            "at": "02.11 00:59",
+            "url": "https://www.instagram.com/ruza.baruz/reel/DfNwHAeN-Mn/",
+            "extra": "",
+            "reason": ""
+          },
+          {
+            "key": "rutube",
+            "name": "RuTube",
+            "connected": false,
+            "state": "not-connected",
+            "state_label": "не подключено",
+            "cls": "off",
+            "at": "",
+            "url": "",
+            "extra": "",
+            "reason": ""
+          },
+          {
+            "key": "tenchat",
+            "name": "TenChat",
+            "connected": true,
+            "state": "not-applicable",
+            "state_label": "эту сеть язык не ведёт",
+            "cls": "off",
+            "at": "",
+            "url": "",
+            "extra": "",
+            "reason": ""
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Выпуск разложен частично: 7 из 14 публикаций в подключённых сетях; остальное ждёт запуска на этапе 13.",
+      "Первая публикация — 02.11.2026 00:44, последняя — 04.11.2026 00:05.",
+      "RuTube: адаптера нет — публикация только вручную, в знаменатель он не входит. TenChat ведёт только русский язык, TikTok — только английский (решение владельца 30.10.2026), поэтому у остальных версий эти сети стоят как «эту сеть язык не ведёт»."
+    ]
+  },
+  "online": {
+    "readonly": true,
+    "generated_at": "2026-12-22 17:54",
+    "timezone": "Europe/Moscow"
+  }
+}
